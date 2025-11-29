@@ -10,7 +10,7 @@ export default function Hero() {
           <h5 className="text-dark-accent font-bold uppercase mb-4">
             {HERO_CONTENT.name}
           </h5>
-          <h1 className="text-[52px] text-light md:text-[72px] font-extrabold leading-tight mb-6">
+          <h1 className="text-[40px] text-light md:text-[72px] font-extrabold leading-tight mb-6">
             {HERO_CONTENT.title[0]} <br />
             {HERO_CONTENT.title[1]}
           </h1>

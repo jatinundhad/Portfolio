@@ -60,7 +60,7 @@ export default function Navbar() {
             );
           })}
           {/* Contact */}
-          <div className="flex active:scale-95 w-full h-9 justify-center items-center text-[14px] font-bold cursor-pointer border-white border rounded-md sm:hover:bg-light hover:text-bg-dark transition-all duration-300 ease-out bg-transparent text-dark sm:text-light">
+          <div className="flex active:scale-95 w-full h-9 justify-center text-light items-center text-[14px] font-bold cursor-pointer border-white border rounded-md hover:bg-light hover:text-bg-dark transition-all duration-300 ease-out bg-transparent sm:text-light">
             CONTACT
           </div>
         </div>
