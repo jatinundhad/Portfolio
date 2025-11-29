@@ -1,12 +1,12 @@
 "use client";
 import { useState } from "react";
 import { Menu, Pentagon } from "lucide-react";
-import { NAVBAR_ROUTES, NAVBAR_TITLE } from "@/constants";
+import { NAVBAR_ROUTES, NAVBAR_TITLE } from "@/../constants";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState<boolean>(false);
   return (
-    <nav className="fixed top-0 w-full min-h-20 bg-bg-dark content-center">
+    <nav className="sticky top-0 w-full min-h-20 bg-bg-dark content-center">
       <div
         className={`mx-[23px] md:mx-[135px] flex justify-between items-center`}
       >
