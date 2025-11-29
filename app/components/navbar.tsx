@@ -1,14 +1,14 @@
 "use client";
 import { useState } from "react";
 import { Menu, Pentagon } from "lucide-react";
-import { NAVBAR_ROUTES, NAVBAR_TITLE } from "@/constants";
+import { NAVBAR_ROUTES, NAVBAR_TITLE } from "@/constants/constants";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState<boolean>(false);
   return (
-    <nav className="fixed top-0 w-full min-h-20 bg-bg-dark content-center">
+    <nav className="fixed top-0 w-full min-h-20 backdrop-blur-sm content-center z-50">
       <div
-        className={`mx-[23px] md:mx-[135px] flex justify-between items-center`}
+        className={`my-[10px] mx-[23px] md:mx-[135px] flex justify-between items-center`}
       >
         {/* Logo */}
         <div className="text-light flex gap-1.5 items-center justify-center h-12 content-center">
@@ -43,9 +43,9 @@ export default function Navbar() {
       </div>
       <div
         className={`
-    md:hidden bg-bg-dark w-full fixed pt-1.5 top-16 px-[23px] pb-4 overflow-hidden
-    transition-all duration-400 ease-out
-    ${isOpen ? "max-h-[300px] opacity-100" : "max-h-0 opacity-0"}
+    md:hidden w-full px-[23px] overflow-hidden
+    transition-all duration-400 ease-out backdrop-blur-sm
+    ${isOpen ? "py-[10px] max-h-[300px] opacity-100" : "max-h-0 opacity-0"}
   `}
       >
         <div className="flex flex-col justify-center items-start gap-1.5">
@@ -60,7 +60,7 @@ export default function Navbar() {
             );
           })}
           {/* Contact */}
-          <div className="flex active:scale-95 w-full h-9 justify-center items-center text-[14px] font-bold cursor-pointer border-white/30 border rounded-md text-light hover:bg-light hover:text-bg-dark transition-all duration-300 ease-out">
+          <div className="flex active:scale-95 w-full h-9 justify-center items-center text-[14px] font-bold cursor-pointer border-white/30 border rounded-md sm:hover:bg-light hover:text-bg-dark transition-all duration-300 ease-out bg-white sm:bg-bg-dark text-dark sm:text-light">
             CONTACT
           </div>
         </div>
