@@ -1,2 +1,11 @@
 export const NAVBAR_TITLE = "Lorem";
 export const NAVBAR_ROUTES = ["About", "Services", "Projects", "FAQ"];
+
+export const HERO_CONTENT = {
+  name: "Gabriel Pires",
+  title: ["The Simple,", "Clean Design"],
+  description:
+    "Agency provides a full service range including technical skills, design, business understanding.",
+  buttonText: "See My Work",
+  imageAlt: "Gabriel Pires",
+};
