@@ -44,9 +44,9 @@
 
 @layer components {
   .button-light {
-    @apply bg-dark-accent rounded-[6px] text-light hover:bg-dark-gray;
+    @apply bg-dark-accent rounded-md text-light hover:bg-dark-gray;
   }
   .button-dark {
-    @apply bg-light rounded-[6px] text-dark-gray hover:bg-light-gray;
+    @apply bg-light rounded-md text-dark-gray hover:bg-light-gray;
   }
 }
