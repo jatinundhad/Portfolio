@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Epilogue, Poppins } from "next/font/google";
-import Navbar from "@/components/navbar";
+import Navbar from "@/app/components/navbar";
 import "./globals.css";
 
 const poppins = Poppins({

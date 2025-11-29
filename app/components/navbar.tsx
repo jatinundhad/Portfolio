@@ -21,7 +21,7 @@ export default function Navbar() {
           return (
             <div
               key={index}
-              className="hidden md:inline cursor-pointer text-light text-[14px] font-normal"
+              className="hidden hover:underline active:scale-95 md:inline cursor-pointer text-light text-[14px] font-normal"
             >
               {route}
             </div>
@@ -29,13 +29,13 @@ export default function Navbar() {
         })}
 
         {/* Contact */}
-        <div className="hidden md:flex w-[138px] h-12 justify-center items-center text-[14px] font-bold cursor-pointer border-white/30 border rounded-md text-light hover:bg-light hover:text-bg-dark transition-all duration-300 ease-out">
+        <div className="hidden active:scale-95 md:flex w-[138px] h-12 justify-center items-center text-[14px] font-bold cursor-pointer border-white/30 border rounded-md text-light hover:bg-light hover:text-bg-dark transition-all duration-300 ease-out">
           CONTACT
         </div>
 
         {/* Hamburger Icon */}
         <div
-          className="w-12 h-12 flex justify-center items-center border-white/30 border rounded-md text-light cursor-pointer md:hidden"
+          className="w-12 h-12 flex active:scale-95 justify-center items-center border-white/30 border rounded-md text-light cursor-pointer md:hidden"
           onClick={() => setIsOpen(!isOpen)}
         >
           <Menu size={16} color="#ffffff" strokeWidth={1} absoluteStrokeWidth />
@@ -53,14 +53,14 @@ export default function Navbar() {
             return (
               <div
                 key={index}
-                className="cursor-pointer text-light text-[14px] font-normal"
+                className="cursor-pointer active:scale-95 text-light text-[14px] font-normal"
               >
                 {route}
               </div>
             );
           })}
           {/* Contact */}
-          <div className="flex w-full h-9 justify-center items-center text-[14px] font-bold cursor-pointer border-white/30 border rounded-md text-light hover:bg-light hover:text-bg-dark transition-all duration-300 ease-out">
+          <div className="flex active:scale-95 w-full h-9 justify-center items-center text-[14px] font-bold cursor-pointer border-white/30 border rounded-md text-light hover:bg-light hover:text-bg-dark transition-all duration-300 ease-out">
             CONTACT
           </div>
         </div>
