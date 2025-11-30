@@ -17,7 +17,7 @@ const iconMap: Record<string, React.ElementType> = {
 
 export default function Service() {
     return (
-        <Section className="bg-bg-light md:py-20">
+        <Section className="bg-bg-light md:py-20" theme="light">
             <div className="container mx-auto text-center ">
                 {/* Header */}
                 <div className="mb-16 max-w-xl mx-auto">
