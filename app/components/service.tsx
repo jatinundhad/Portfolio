@@ -1,9 +1,17 @@
 import { SERVICE_CONTENT } from "@/constants/constants";
-import { Code, Palette, Plus } from "lucide-react";
+import {
+    Plus,
+    Monitor,
+    Server,
+    Database,
+    CheckSquare,
+} from "lucide-react";
 
 const iconMap: Record<string, React.ElementType> = {
-    Palette: Palette,
-    Code: Code,
+    Monitor: Monitor,
+    Server: Server,
+    Database: Database,
+    CheckSquare: CheckSquare,
 };
 
 export default function Service() {
@@ -22,49 +30,41 @@ export default function Service() {
 
                 {/* Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-2 border border-dark-accent rounded-md">
-                    <div className="w-full h-full md:p-[30px] p-[20px]
-                    border-b border-e-[0px] sm:border-b-[0px] sm:border-e border-dark-accent">
-                        <div>
-                            <div className="flex items-center gap-4 mb-8">
-                                <div className="bg-dark-accent text-white p-3 rounded-full">
-                                    <Palette className="w-10 h-10" />
+                    {SERVICE_CONTENT.items.map((item, index) => {
+                        const Icon = iconMap[item.icon];
+                        let borderClass = "";
+                        if (index === 0) borderClass = "border-b border-dark-accent md:border-r";
+                        else if (index === 1) borderClass = "border-b border-dark-accent";
+                        else if (index === 2)
+                            borderClass = "border-b border-dark-accent md:border-b-0 md:border-r";
+
+                        return (
+                            <div
+                                key={index}
+                                className={`w-full h-full md:p-[30px] p-[20px] ${borderClass}`}
+                            >
+                                <div>
+                                    <div className="flex items-center gap-4 mb-8">
+                                        <div className="bg-dark-accent text-white p-3 rounded-full">
+                                            <Icon className="w-10 h-10" />
+                                        </div>
+                                        <h4 className="text-dark font-extrabold leading-tight text-left">
+                                            {item.title}
+                                        </h4>
+                                    </div>
+                                    <p className="text-dark/64 text-[16px] max-w-md mb-8 text-left">
+                                        {item.description}
+                                    </p>
+                                    <button className="flex items-center gap-2 text-dark text-sm mt-auto group cursor-pointer">
+                                        <div className="bg-white rounded-full p-1 shadow-md group-hover:bg-dark-accent group-hover:text-white transition-colors text-dark-accent">
+                                            <Plus className="w-7 h-7" />
+                                        </div>
+                                        Learn More
+                                    </button>
                                 </div>
-                                <h4 className="text-dark font-extrabold leading-tight">
-                                    {SERVICE_CONTENT.items[0].title}
-                                </h4>
                             </div>
-                            <p className="text-dark/64 text-[16px] max-w-md mb-8 text-left">
-                                {SERVICE_CONTENT.items[0].description}
-                            </p>
-                            <button className="flex items-center gap-2 text-dark text-sm mt-auto group cursor-pointer">
-                                <div className="bg-white rounded-full p-1 shadow-md group-hover:bg-dark-accent group-hover:text-white transition-colors text-dark-accent">
-                                    <Plus className="w-7 h-7" />
-                                </div>
-                                Learn More
-                            </button>
-                        </div>
-                    </div>
-                    <div className="w-full h-full md:p-[30px] p-[20px]">
-                        <div>
-                            <div className="flex items-center gap-4 mb-8">
-                                <div className="bg-dark-accent text-white p-3 rounded-full">
-                                    <Code className="w-10 h-10" />
-                                </div>
-                                <h4 className="text-dark font-extrabold leading-tight">
-                                    {SERVICE_CONTENT.items[1].title}
-                                </h4>
-                            </div>
-                            <p className="text-dark/64 text-[16px] max-w-md mb-8 text-left">
-                                {SERVICE_CONTENT.items[1].description}
-                            </p>
-                            <button className="flex items-center gap-2 text-dark text-sm mt-auto group cursor-pointer">
-                                <div className="bg-white rounded-full p-1 shadow-md group-hover:bg-dark-accent group-hover:text-white transition-colors text-dark-accent">
-                                    <Plus className="w-7 h-7" />
-                                </div>
-                                Learn More
-                            </button>
-                        </div>
-                    </div>
+                        );
+                    })}
                 </div>
 
                 {/* Footer */}

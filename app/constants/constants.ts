@@ -15,16 +15,28 @@ export const SERVICE_CONTENT = {
   title: "How I Can Help You With",
   items: [
     {
-      title: "Design",
-      description:
-        "Agency provides a full service range including technical skills, design, business understanding.",
-      icon: "Palette",
-    },
-    {
-      title: "Development",
+      title: "Frontend Development",
       description:
         "Full service range including technical skills, design, business understanding.",
-      icon: "Code",
+      icon: "Monitor",
+    },
+    {
+      title: "Backend Development",
+      description:
+        "Full service range including technical skills, design, business understanding.",
+      icon: "Server",
+    },
+    {
+      title: "Database Design",
+      description:
+        "Agency provides a full service range including technical skills, design, business understanding.",
+      icon: "Database",
+    },
+    {
+      title: "Testing",
+      description:
+        "Full service range including technical skills, design, business understanding.",
+      icon: "CheckSquare",
     },
   ],
 };
