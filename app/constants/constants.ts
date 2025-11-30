@@ -17,4 +17,6 @@ export const TECHNOLOGIES_FILES = [
   "pytest.png",
   "python.png",
   "react-js.png",
+  "jest.png",
+  "redux.png"
 ];
