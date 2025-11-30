@@ -1,5 +1,18 @@
 export const NAVBAR_TITLE = "Lorem";
-export const NAVBAR_ROUTES = ["About", "Services", "Projects", "FAQ"];
+
+export interface NavbarLables {
+  label: string;
+  link: string;
+}
+
+export const PROJECT_ID = "project";
+
+export const NAVBAR_ROUTES: NavbarLables[] = [
+  { label: "About", link: "" },
+  { label: "Services", link: "" },
+  { label: "Projects", link: `/#${PROJECT_ID}` },
+  { label: "FAQ", link: "" },
+];
 
 export const HERO_CONTENT = {
   name: "Gabriel Pires",

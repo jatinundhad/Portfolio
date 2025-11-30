@@ -1,4 +1,8 @@
-import { ALL_PROJECTS, ProjectCardProps } from "@/constants/constants";
+import {
+  ALL_PROJECTS,
+  PROJECT_ID,
+  ProjectCardProps,
+} from "@/constants/constants";
 import { Github, Link } from "lucide-react";
 import Image from "next/image";
 
@@ -36,7 +40,7 @@ function ProjectCard({ project }: { project: ProjectCardProps }) {
 
 export default function Projects() {
   return (
-    <div className="w-full py-6 bg-bg-dark">
+    <section id={PROJECT_ID} className="w-full py-6 bg-bg-dark">
       <div className="px-[23px] md:px-[135px]">
         <h5 className="text-light-accent">PORTFOLIO</h5>
         <h2 className="text-light font-extrabold">Projects</h2>
@@ -46,6 +50,6 @@ export default function Projects() {
           return <ProjectCard project={project} key={index} />;
         })}
       </div>
-    </div>
+    </section>
   );
 }

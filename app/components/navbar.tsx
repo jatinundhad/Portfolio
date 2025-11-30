@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { Menu, Pentagon } from "lucide-react";
 import { NAVBAR_ROUTES, NAVBAR_TITLE } from "@/constants/constants";
+import Link from "next/link";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState<boolean>(false);
@@ -19,12 +20,13 @@ export default function Navbar() {
         {/* Sections */}
         {NAVBAR_ROUTES.map((route, index) => {
           return (
-            <div
+            <Link
               key={index}
+              href={route.link}
               className="hidden hover:underline active:scale-95 md:inline cursor-pointer text-light text-[14px] font-normal"
             >
-              {route}
-            </div>
+              {route.label}
+            </Link>
           );
         })}
 
@@ -55,7 +57,7 @@ export default function Navbar() {
                 key={index}
                 className="cursor-pointer active:scale-95 text-light text-[14px] font-normal"
               >
-                {route}
+                {route.label}
               </div>
             );
           })}
