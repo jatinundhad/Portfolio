@@ -9,3 +9,14 @@ export const HERO_CONTENT = {
   buttonText: "See My Work",
   imageAlt: "Gabriel Pires",
 };
+
+export const TECHNOLOGIES_FILES = [
+  "angular.png",
+  "mongo-db.png",
+  "next-js.png",
+  "pytest.png",
+  "python.png",
+  "react-js.png",
+  "jest.png",
+  "redux.png"
+];

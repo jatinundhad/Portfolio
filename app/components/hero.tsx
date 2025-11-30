@@ -3,21 +3,21 @@ import Image from "next/image";
 
 export default function Hero() {
   return (
-    <section className="bg-bg-dark min-h-screen flex items-center justify-center px-[23px] md:px-[135px] overflow-hidden py-15 md:py-0">
+    <section className="bg-bg-dark min-h-screen flex items-center justify-center px-[23px] md:px-[135px] overflow-hidden pt-20 pb-6">
       <div className="container mx-auto flex flex-col-reverse md:grid md:grid-cols-2 gap-4 md:gap-12 items-center max-w-8xl">
         {/* Left Content */}
         <div className="flex flex-col items-center md:items-start z-10 text-center md:text-left mt-10 md:mt-0">
           <h5 className="text-dark-accent font-bold uppercase mb-4">
             {HERO_CONTENT.name}
           </h5>
-          <h1 className="text-[52px] text-light md:text-[72px] font-extrabold leading-tight mb-6">
+          <h1 className="text-[40px] text-light md:text-[72px] font-extrabold leading-tight mb-6">
             {HERO_CONTENT.title[0]} <br />
             {HERO_CONTENT.title[1]}
           </h1>
           <p className="text-light/64 text-[16px] max-w-md mb-8 leading-relaxed">
             {HERO_CONTENT.description}
           </p>
-          <button className="bg-dark-accent text-white w-[154px] h-[48px] rounded-md font-bold uppercase shadow-lg hover:bg-[#d65a46] active:scale-95 cursor-pointer">
+          <button className="bg-dark-accent text-white w-[154px] h-12 rounded-md font-bold uppercase shadow-lg hover:bg-[#d65a46] active:scale-95 cursor-pointer">
             {HERO_CONTENT.buttonText}
           </button>
         </div>

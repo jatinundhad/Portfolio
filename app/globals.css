@@ -50,3 +50,35 @@
     @apply bg-light rounded-md text-dark-gray hover:bg-light-gray;
   }
 }
+
+@keyframes marquee {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* Define a utility to use the keyframes within Tailwind's system */
+@layer utilities {
+  .animate-marquee-slow {
+    animation: marquee 15s linear infinite;
+  }
+}
+
+/* Optional: For a continuous loop effect, you often need two identical elements */
+@keyframes marquee-continuous {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@layer utilities {
+  .animate-marquee-continuous {
+    animation: marquee-continuous 30s linear infinite; /* Adjust duration as needed */
+  }
+}
