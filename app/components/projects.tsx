@@ -1,3 +1,5 @@
+"use client";
+
 import {
   ALL_PROJECTS,
   PROJECT_ID,
@@ -8,12 +10,12 @@ import Image from "next/image";
 
 function ProjectCard({ project }: { project: ProjectCardProps }) {
   return (
-    <div className="m-2 rounded-2xl group relative w-[300px] h-[400px] md:w-[400px] md:h-[500px]">
+    <div className="m-2 rounded-sm group relative w-[300px] h-[400px] md:w-[400px] md:h-[500px]">
       <Image
         src={project.image}
         alt={project.image}
         fill
-        className="transition-all rounded-2xl duration-400 opacity-90 group-hover:opacity-7"
+        className="transition-all rounded-sm duration-400 opacity-90 group-hover:opacity-7"
       />
       <h3 className="group-hover:hidden absolute bottom-3 text-center left-3 text-light font-semibold drop-shadow-lg z-10">
         {project.title}
