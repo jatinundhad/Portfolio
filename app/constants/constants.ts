@@ -10,6 +10,17 @@ export const HERO_CONTENT = {
   imageAlt: "Gabriel Pires",
 };
 
+export const TECHNOLOGIES_FILES = [
+  "angular.png",
+  "mongo-db.png",
+  "next-js.png",
+  "pytest.png",
+  "python.png",
+  "react-js.png",
+  "jest.png",
+  "redux.png"
+];
+
 export const SERVICE_CONTENT = {
   subtitle: "Service",
   title: "How I Can Help You With",
