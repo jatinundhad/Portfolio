@@ -6,6 +6,7 @@ import {
     Database,
     CheckSquare,
 } from "lucide-react";
+import Section from "@/UI/section";
 
 const iconMap: Record<string, React.ElementType> = {
     Monitor: Monitor,
@@ -16,7 +17,7 @@ const iconMap: Record<string, React.ElementType> = {
 
 export default function Service() {
     return (
-        <section className="bg-bg-light min-h-screen flex items-center justify-center px-[23px] md:px-[135px] overflow-hidden py-15 md:py-20">
+        <Section className="bg-bg-light md:py-20">
             <div className="container mx-auto text-center ">
                 {/* Header */}
                 <div className="mb-16 max-w-xl mx-auto">
@@ -72,6 +73,6 @@ export default function Service() {
                     Want more service? <span className="text-dark">Explore Now</span>
                 </div>
             </div>
-        </section>
+        </Section>
     );
 }
