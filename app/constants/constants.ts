@@ -18,5 +18,48 @@ export const TECHNOLOGIES_FILES = [
   "python.png",
   "react-js.png",
   "jest.png",
-  "redux.png"
+  "redux.png",
+];
+
+export interface ProjectCardProps {
+  title: string;
+  description: string;
+  image: string;
+  github: string;
+  demo: string;
+}
+
+export const ALL_PROJECTS: ProjectCardProps[] = [
+  {
+    title: "title",
+    description:
+      "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
+    image: "/projects/docs.jpg",
+    github: "github",
+    demo: "demo",
+  },
+  {
+    title: "title",
+    description:
+      "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
+    image: "/projects/docs.jpg",
+    github: "github",
+    demo: "demo",
+  },
+  {
+    title: "title",
+    description:
+      "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
+    image: "/projects/docs.jpg",
+    github: "github",
+    demo: "demo",
+  },
+  {
+    title: "title",
+    description:
+      "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
+    image: "/projects/docs.jpg",
+    github: "github",
+    demo: "demo",
+  },
 ];
