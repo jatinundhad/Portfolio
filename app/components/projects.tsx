@@ -10,31 +10,55 @@ import Image from "next/image";
 
 function ProjectCard({ project }: { project: ProjectCardProps }) {
   return (
-    <div className="m-2 rounded-sm group relative w-[300px] h-[400px] md:w-[400px] md:h-[500px]">
+    <div className="m-2 rounded-sm group relative w-[300px] h-[300px] md:w-[295px] md:h-[330px] overflow-hidden">
+      {/* IMAGE */}
       <Image
         src={project.image}
         alt={project.image}
         fill
-        className="transition-all rounded-sm duration-400 opacity-90 group-hover:opacity-7"
+        className="transition-all rounded-sm duration-500 opacity-90 group-hover:opacity-10"
       />
+
+      {/* TITLE BEFORE HOVER */}
       <h3 className="group-hover:hidden absolute bottom-3 text-center left-3 text-light font-semibold drop-shadow-lg z-10">
         {project.title}
       </h3>
-      <div className="hidden absolute group-hover:block w-full text-light p-3 h-full overflow-y-auto">
-        <h3 className="font-semibold ">{project.title}</h3>
-        <div className="w-full flex gap-3 mb-3">
-          {project.github ? (
-            <a className="" href={project.github}>
-              <Github />
-            </a>
-          ) : null}
-          {project.demo ? (
-            <a className="" href={project.demo}>
-              <Link />
-            </a>
-          ) : null}
+
+      {/* HOVER CONTENT WRAPPER (ANIMATED) */}
+      <div
+        className="
+      absolute inset-0 p-3 text-light group-hover:overflow-y-auto
+      pointer-events-none
+    "
+      >
+        <div
+          className="
+        opacity-0 translate-y-10
+        group-hover:opacity-100 group-hover:translate-y-0
+        transition-all duration-500 ease-out
+        pointer-events-auto
+      "
+        >
+          {/* Title */}
+          <h3 className="font-semibold mb-2">{project.title}</h3>
+
+          {/* Links */}
+          <div className="w-full flex gap-3 mb-3">
+            {project.github ? (
+              <a className="" href={project.github} target="_blank">
+                <Github />
+              </a>
+            ) : null}
+            {project.demo ? (
+              <a className="" href={project.demo} target="_blank">
+                <Link />
+              </a>
+            ) : null}
+          </div>
+
+          {/* DESCRIPTION (scrollable) */}
+          <p className="text-white text-sm">{project.description}</p>
         </div>
-        <p className="text-white text-sm">{project.description}</p>
       </div>
     </div>
   );
