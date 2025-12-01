@@ -42,7 +42,7 @@ export default function Service() {
                         return (
                             <div
                                 key={index}
-                                className={`w-full h-full md:p-[30px] p-[20px] ${borderClass}`}
+                                className={`w-full h-full md:p-[30px] p-[20px] ${borderClass} hover:bg-light  transition-colors`}
                             >
                                 <div>
                                     <div className="flex items-center gap-4 mb-8">
