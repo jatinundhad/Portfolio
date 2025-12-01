@@ -16,25 +16,25 @@ function ProjectCard({ project }: { project: ProjectCardProps }) {
         src={project.image}
         alt={project.image}
         fill
-        className="transition-all rounded-sm duration-500 opacity-90 group-hover:opacity-10"
+        className="transition-all rounded-sm duration-500 opacity-90 group-active:opacity-10 group-hover:opacity-10"
       />
 
       {/* TITLE BEFORE HOVER */}
-      <h3 className="group-hover:hidden absolute bottom-3 text-center left-3 text-light font-semibold drop-shadow-lg z-10">
+      <h3 className="group-active:hidden group-hover:hidden absolute bottom-3 text-center left-3 text-light font-semibold drop-shadow-lg z-10">
         {project.title}
       </h3>
 
       {/* HOVER CONTENT WRAPPER (ANIMATED) */}
       <div
         className="
-      absolute inset-0 p-3 text-light group-hover:overflow-y-auto
+      absolute inset-0 p-3 text-light group-hover:overflow-y-auto group-active:overflow-y-auto
       pointer-events-none
     "
       >
         <div
           className="
         opacity-0 translate-y-10
-        group-hover:opacity-100 group-hover:translate-y-0
+        group-hover:opacity-100 group-hover:translate-y-0 group-active:opacity-100 group-active:translate-y-0
         transition-all duration-500 ease-out
         pointer-events-auto
       "
