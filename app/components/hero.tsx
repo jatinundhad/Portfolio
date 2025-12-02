@@ -1,9 +1,13 @@
 import { HERO_CONTENT } from "@/constants/constants";
 import Image from "next/image";
+import Section from "@/UI/section";
 
 export default function Hero() {
   return (
-    <section className="bg-bg-dark min-h-screen flex items-center justify-center px-[23px] md:px-[135px] overflow-hidden pt-20 pb-6">
+    <Section
+      className="flex items-center justify-center overflow-hidden bg-bg-dark md:py-0"
+      theme="dark"
+    >
       <div className="container mx-auto flex flex-col-reverse md:grid md:grid-cols-2 gap-4 md:gap-12 items-center max-w-8xl">
         {/* Left Content */}
         <div className="flex flex-col items-center md:items-start z-10 text-center md:text-left mt-10 md:mt-0">
@@ -39,6 +43,6 @@ export default function Hero() {
           </div>
         </div>
       </div>
-    </section>
+    </Section>
   );
 }

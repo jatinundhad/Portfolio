@@ -4,7 +4,10 @@ import { TECHNOLOGIES_FILES } from "@/constants/constants";
 
 export default function KnownTechnologies() {
   return (
-    <section className="px-[23px] py-6 overflow-hidden w-full md:px-[135px]">
+    <section
+      data-theme="light"
+      className="px-[23px] py-10 overflow-hidden w-full md:px-[135px] border-b border-dark-accent/60"
+    >
       <h5 className="text-center font-semibold text-dark-accent">
         Technologies I Work With
       </h5>

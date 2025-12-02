@@ -1,5 +1,20 @@
 export const NAVBAR_TITLE = "Lorem";
-export const NAVBAR_ROUTES = ["About", "Services", "Projects", "FAQ"];
+
+export interface NavbarLables {
+  label: string;
+  link: string;
+}
+
+export const PROJECT_ID = "project";
+export const SERVICE_ID = "service";
+export const ABOUT_ME_ID = "about-me";
+
+export const NAVBAR_ROUTES: NavbarLables[] = [
+  { label: "About", link: `/#${ABOUT_ME_ID}` },
+  { label: "Services", link: `/#${SERVICE_ID}` },
+  { label: "Projects", link: `/#${PROJECT_ID}` },
+  { label: "FAQ", link: "" },
+];
 
 export const HERO_CONTENT = {
   name: "Gabriel Pires",
@@ -10,6 +25,15 @@ export const HERO_CONTENT = {
   imageAlt: "Gabriel Pires",
 };
 
+export const ABOUT_ME = {
+  name: "Gabriel Pires",
+  title: "Professional Web Designer",
+  subtitle: "Provides a full service range",
+  description: `Ability to put themselves in the merchant's shoes. It is meant to
+            partner on the long run, and work as an extension of the merchant's
+            team.`
+}
+
 export const TECHNOLOGIES_FILES = [
   "angular.png",
   "mongo-db.png",
@@ -18,5 +42,79 @@ export const TECHNOLOGIES_FILES = [
   "python.png",
   "react-js.png",
   "jest.png",
-  "redux.png"
+  "redux.png",
 ];
+
+export interface ProjectCardProps {
+  title: string;
+  description: string;
+  image: string;
+  github: string;
+  demo: string;
+}
+
+export const ALL_PROJECTS: ProjectCardProps[] = [
+  {
+    title: "title",
+    description:
+      "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
+    image: "/projects/docs.jpg",
+    github: "github",
+    demo: "demo",
+  },
+  {
+    title: "title",
+    description:
+      "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
+    image: "/projects/docs.jpg",
+    github: "github",
+    demo: "demo",
+  },
+  {
+    title: "title",
+    description:
+      "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
+    image: "/projects/docs.jpg",
+    github: "github",
+    demo: "demo",
+  },
+  {
+    title: "title",
+    description:
+      "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
+    image: "/projects/docs.jpg",
+    github: "github",
+    demo: "demo",
+  },
+];
+
+export const SERVICE_CONTENT = {
+  subtitle: "Service",
+  title: "How I Can Help You With",
+  items: [
+    {
+      title: "Frontend Development",
+      description:
+        "Full service range including technical skills, design, business understanding.",
+      icon: "Monitor",
+    },
+    {
+      title: "Backend Development",
+      description:
+        "Full service range including technical skills, design, business understanding.",
+      icon: "Server",
+    },
+    {
+      title: "Database Design",
+      description:
+        "Agency provides a full service range including technical skills, design, business understanding.",
+      icon: "Database",
+    },
+    {
+      title: "Testing",
+      description:
+        "Full service range including technical skills, design, business understanding.",
+      icon: "CheckSquare",
+    },
+  ],
+};

@@ -1,10 +1,19 @@
 import { BriefcaseBusiness, CalendarCheck } from "lucide-react";
+import { ABOUT_ME_ID, ABOUT_ME } from "@/constants/constants";
+import Section from "@/UI/section";
 import Image from "next/image";
 
 export default function AboutMe() {
   return (
-    <section className="px-[23px] md:px-[135px] w-full my-6 mb-[113px]">
-      <div className="w-full flex items-center flex-wrap my-[50px] justify-around">
+    <Section
+      id={ABOUT_ME_ID}
+      theme="light"
+      className="px-[23px] md:px-[135px] w-full"
+    >
+      <h2 className="text-dark text-center font-extrabold text-[40px] md:text-[56px] leading-tight">
+        About Me
+      </h2>
+      <div className="w-full flex items-center flex-wrap mb-[50px] justify-around">
         <div>
           <Image
             src="/about-me-pic.png"
@@ -16,21 +25,19 @@ export default function AboutMe() {
           />
         </div>
         <div className="w-[400px]">
-          <h5 className="text-dark-accent">GABRIEL PIRES</h5>
+          <h5 className="text-dark-accent">{ABOUT_ME.name}</h5>
           <h2 className="text-[40px] md:text-[56px] font-extrabold text-dark">
-            Professional Web Designer
+            {ABOUT_ME.title}
           </h2>
-          <p className="text-[20px] text-dark">Provides a full service range</p>
+          <p className="text-[20px] text-dark">{ABOUT_ME.subtitle}</p>
           <div className="text-[16px] text-dark-gray">
-            Ability to put themselves in the merchant's shoes. It is meant to
-            partner on the long run, and work as an extension of the merchant's
-            team.
+            {ABOUT_ME.description}
           </div>
         </div>
       </div>
       <div>
         <div className="w-full grid place-items-center grid-cols-1 md:grid-cols-2">
-          <div className="w-full h-44 border-2 border-b-0 md:border-b-2 md:border-r-0 border-[#F3D1BF] rounded-t-sm md:rounded-l-sm md:rounded-t-none flex justify-center items-center m-0">
+          <div className="w-full hover:bg-light transition-colors h-44 border-2 border-b-0 md:border-b-2 md:border-r-0 border-[#F3D1BF] rounded-t-sm md:rounded-l-sm md:rounded-t-none flex justify-center items-center m-0">
             <div className="rounded-full w-12 h-12 md:w-20 md:h-20 bg-[#EF6C57] flex justify-center items-center">
               <CalendarCheck
                 size={48}
@@ -43,7 +50,7 @@ export default function AboutMe() {
               <div className="font-[20px]">Years of experience</div>
             </div>
           </div>
-          <div className="w-full h-44 border-2 border-[#F3D1BF] rounded-b-sm md:rounded-r-sm md:rounded-bl-none flex justify-center items-center m-0">
+          <div className="w-full hover:bg-light transition-colors h-44 border-2 border-[#F3D1BF] rounded-b-sm md:rounded-r-sm md:rounded-bl-none flex justify-center items-center m-0">
             <div className="rounded-full w-12 h-12 md:w-20 md:h-20 bg-[#EF6C57] flex justify-center items-center">
               <BriefcaseBusiness
                 size={48}
@@ -58,6 +65,6 @@ export default function AboutMe() {
           </div>
         </div>
       </div>
-    </section>
+    </Section>
   );
 }

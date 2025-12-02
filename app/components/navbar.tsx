@@ -1,44 +1,91 @@
 "use client";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Menu, Pentagon } from "lucide-react";
 import { NAVBAR_ROUTES, NAVBAR_TITLE } from "@/constants/constants";
+import Link from "next/link";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState<boolean>(false);
+  const [theme, setTheme] = useState<"light" | "dark">("dark");
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const currentTheme = entry.target.getAttribute("data-theme");
+            if (currentTheme) {
+              setTheme(currentTheme as "light" | "dark");
+            }
+          }
+        });
+      },
+      {
+        rootMargin: "-10% 0px -90% 0px",
+        threshold: 0,
+      }
+    );
+
+    const sections = document.querySelectorAll("section[data-theme]");
+    sections.forEach((section) => observer.observe(section));
+
+    return () => {
+      sections.forEach((section) => observer.unobserve(section));
+    };
+  }, []);
+
+  const textColor = theme === "dark" ? "text-light" : "text-dark";
+  const borderColor = theme === "dark" ? "border-white/30" : "border-dark/30";
+  const pentagonColor = "#EF6D58";
+  const hamburgerColor = theme === "dark" ? "#ffffff" : "#391400";
+  const contactColor = theme === "dark" ? "hover:bg-light" : "hover:bg-dark";
+  const contactTextColor =
+    theme === "dark" ? "hover:text-dark" : "hover:text-light";
+
   return (
-    <nav className="fixed top-0 w-full min-h-20 backdrop-blur-lg content-center z-50">
+    <nav className="fixed top-0 w-full min-h-20 backdrop-blur-lg content-center z-50 transition-colors duration-300">
       <div
         className={`my-2.5 mx-[23px] md:mx-[135px] flex justify-between items-center`}
       >
         {/* Logo */}
-        <div className="text-light flex gap-1.5 items-center justify-center h-12 content-center">
-          <Pentagon size={48} color="#EF6D58" strokeWidth={2} />
+        <div
+          className={`${textColor} flex gap-1.5 items-center justify-center h-12 content-center transition-colors duration-300`}
+        >
+          <Pentagon size={48} color={pentagonColor} strokeWidth={2} />
           <h4 className="inline">{NAVBAR_TITLE}</h4>
         </div>
 
         {/* Sections */}
         {NAVBAR_ROUTES.map((route, index) => {
           return (
-            <div
+            <Link
               key={index}
-              className="hidden hover:underline active:scale-95 md:inline cursor-pointer text-light text-[14px] font-normal"
+              href={route.link}
+              className={`hidden hover:underline active:scale-95 md:inline cursor-pointer ${textColor} text-[14px] font-normal transition-colors duration-300`}
             >
-              {route}
-            </div>
+              {route.label}
+            </Link>
           );
         })}
 
         {/* Contact */}
-        <div className="hidden active:scale-95 md:flex w-[138px] h-12 justify-center items-center text-[14px] font-bold cursor-pointer border-white/30 border rounded-md text-light hover:bg-light hover:text-bg-dark transition-all duration-300 ease-out">
+        <button
+          className={`hidden active:scale-95 md:flex w-[138px] h-12 justify-center items-center text-[14px] font-bold cursor-pointer ${borderColor} border rounded-md ${textColor} ${contactColor} ${contactTextColor} transition-all duration-300 ease-out`}
+        >
           CONTACT
-        </div>
+        </button>
 
         {/* Hamburger Icon */}
         <div
-          className="w-12 h-12 flex active:scale-95 justify-center items-center border-white/30 border rounded-md text-light cursor-pointer md:hidden"
+          className={`w-12 h-12 flex active:scale-95 justify-center items-center ${borderColor} border rounded-md cursor-pointer md:hidden transition-all duration-300`}
           onClick={() => setIsOpen(!isOpen)}
         >
-          <Menu size={16} color="#ffffff" strokeWidth={1} absoluteStrokeWidth />
+          <Menu
+            size={16}
+            color={hamburgerColor}
+            strokeWidth={1}
+            absoluteStrokeWidth
+          />
         </div>
       </div>
       <div
@@ -51,18 +98,21 @@ export default function Navbar() {
         <div className="flex flex-col justify-center items-start gap-1.5">
           {NAVBAR_ROUTES.map((route, index) => {
             return (
-              <div
+              <Link
                 key={index}
-                className="cursor-pointer active:scale-95 text-light text-[14px] font-normal"
+                href={route.link}
+                className={`cursor-pointer active:scale-95 ${textColor} text-[14px] font-normal transition-colors duration-300 hover:underline`}
               >
-                {route}
-              </div>
+                {route.label}
+              </Link>
             );
           })}
           {/* Contact */}
-          <div className="flex active:scale-95 w-full h-9 justify-center text-light items-center text-[14px] font-bold cursor-pointer border-white border rounded-md hover:bg-light hover:text-bg-dark transition-all duration-300 ease-out bg-transparent sm:text-light">
+          <button
+            className={`flex active:scale-95 w-full h-9 justify-center ${textColor} items-center text-[14px] font-bold cursor-pointer ${borderColor} border rounded-md ${contactColor} ${contactTextColor} transition-all duration-300 ease-out bg-transparent sm:text-light`}
+          >
             CONTACT
-          </div>
+          </button>
         </div>
       </div>
     </nav>
