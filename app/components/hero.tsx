@@ -4,7 +4,10 @@ import Section from "@/UI/section";
 
 export default function Hero() {
   return (
-    <Section className="bg-bg-dark md:py-0" theme="dark">
+    <Section
+      className="flex items-center justify-center overflow-hidden bg-bg-dark md:py-0"
+      theme="dark"
+    >
       <div className="container mx-auto flex flex-col-reverse md:grid md:grid-cols-2 gap-4 md:gap-12 items-center max-w-8xl">
         {/* Left Content */}
         <div className="flex flex-col items-center md:items-start z-10 text-center md:text-left mt-10 md:mt-0">
