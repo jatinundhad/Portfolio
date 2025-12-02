@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export default function AboutMe() {
   return (
-    <section className="px-[23px] w-full my-6">
+    <section className="px-[23px] md:px-[135px] w-full my-6 mb-[113px]">
       <div className="w-full flex items-center flex-wrap my-[50px] justify-around">
         <div>
           <Image
@@ -29,21 +29,29 @@ export default function AboutMe() {
         </div>
       </div>
       <div>
-        <div className="w-full flex gap-0 justify-center items-center flex-wrap">
-          <div className="w-[329px] h-[208px] md:w-[506px] md:h-44 border-2 border-[#F3D1BF] rounded-l-sm flex gap-1 items-center p-[48px] m-0">
-            <div className="rounded-full w-20 h-20 bg-[#EF6C57] flex justify-center items-center">
-              <CalendarCheck size={48} color="#ffffff" />
+        <div className="w-full grid place-items-center grid-cols-1 md:grid-cols-2">
+          <div className="w-full h-44 border-2 border-b-0 md:border-b-2 md:border-r-0 border-[#F3D1BF] rounded-t-sm md:rounded-l-sm md:rounded-t-none flex justify-center items-center m-0">
+            <div className="rounded-full w-12 h-12 md:w-20 md:h-20 bg-[#EF6C57] flex justify-center items-center">
+              <CalendarCheck
+                size={48}
+                className="w-7 h-7 md:w-12 md:h-12"
+                color="#ffffff"
+              />
             </div>
-            <div className="pl-[48px]">
+            <div className="pl-12">
               <h3 className="text-dark">3</h3>
               <div className="font-[20px]">Years of experience</div>
             </div>
           </div>
-          <div className="w-[329px] h-[208px] md:w-[506px] md:h-44 border-r-2 border-t-2 border-b-2 border-[#F3D1BF] rounded-r-sm flex gap-1 items-center p-[48px] m-0">
-            <div className="rounded-full w-20 h-20 bg-[#EF6C57] flex justify-center items-center">
-              <BriefcaseBusiness size={48} color="#ffffff" />
+          <div className="w-full h-44 border-2 border-[#F3D1BF] rounded-b-sm md:rounded-r-sm md:rounded-bl-none flex justify-center items-center m-0">
+            <div className="rounded-full w-12 h-12 md:w-20 md:h-20 bg-[#EF6C57] flex justify-center items-center">
+              <BriefcaseBusiness
+                size={48}
+                className="w-7 h-7 md:w-12 md:h-12"
+                color="#ffffff"
+              />
             </div>
-            <div className="pl-[48px]">
+            <div className="pl-12">
               <h3 className="text-dark">3</h3>
               <div className="font-[20px]">Projects Completed</div>
             </div>
