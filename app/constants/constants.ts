@@ -6,10 +6,11 @@ export interface NavbarLables {
 }
 
 export const PROJECT_ID = "project";
+export const SERVICE_ID = "service";
 
 export const NAVBAR_ROUTES: NavbarLables[] = [
   { label: "About", link: "" },
-  { label: "Services", link: "" },
+  { label: "Services", link: `/#${SERVICE_ID}` },
   { label: "Projects", link: `/#${PROJECT_ID}` },
   { label: "FAQ", link: "" },
 ];
@@ -76,3 +77,34 @@ export const ALL_PROJECTS: ProjectCardProps[] = [
     demo: "demo",
   },
 ];
+
+export const SERVICE_CONTENT = {
+  subtitle: "Service",
+  title: "How I Can Help You With",
+  items: [
+    {
+      title: "Frontend Development",
+      description:
+        "Full service range including technical skills, design, business understanding.",
+      icon: "Monitor",
+    },
+    {
+      title: "Backend Development",
+      description:
+        "Full service range including technical skills, design, business understanding.",
+      icon: "Server",
+    },
+    {
+      title: "Database Design",
+      description:
+        "Agency provides a full service range including technical skills, design, business understanding.",
+      icon: "Database",
+    },
+    {
+      title: "Testing",
+      description:
+        "Full service range including technical skills, design, business understanding.",
+      icon: "CheckSquare",
+    },
+  ],
+};
