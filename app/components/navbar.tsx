@@ -2,6 +2,7 @@
 import { useState, useEffect } from "react";
 import { Menu, Pentagon } from "lucide-react";
 import { NAVBAR_ROUTES, NAVBAR_TITLE } from "@/constants/constants";
+import Link from "next/link";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState<boolean>(false);
@@ -38,7 +39,8 @@ export default function Navbar() {
   const pentagonColor = "#EF6D58";
   const hamburgerColor = theme === "dark" ? "#ffffff" : "#391400";
   const contactColor = theme === "dark" ? "hover:bg-light" : "hover:bg-dark";
-  const contactTextColor = theme === "dark" ? "hover:text-dark" : "hover:text-light";
+  const contactTextColor =
+    theme === "dark" ? "hover:text-dark" : "hover:text-light";
 
   return (
     <nav className="fixed top-0 w-full min-h-20 backdrop-blur-lg content-center z-50 transition-colors duration-300">
@@ -46,7 +48,9 @@ export default function Navbar() {
         className={`my-2.5 mx-[23px] md:mx-[135px] flex justify-between items-center`}
       >
         {/* Logo */}
-        <div className={`${textColor} flex gap-1.5 items-center justify-center h-12 content-center transition-colors duration-300`}>
+        <div
+          className={`${textColor} flex gap-1.5 items-center justify-center h-12 content-center transition-colors duration-300`}
+        >
           <Pentagon size={48} color={pentagonColor} strokeWidth={2} />
           <h4 className="inline">{NAVBAR_TITLE}</h4>
         </div>
@@ -54,17 +58,20 @@ export default function Navbar() {
         {/* Sections */}
         {NAVBAR_ROUTES.map((route, index) => {
           return (
-            <div
+            <Link
               key={index}
+              href={route.link}
               className={`hidden hover:underline active:scale-95 md:inline cursor-pointer ${textColor} text-[14px] font-normal transition-colors duration-300`}
             >
-              {route}
-            </div>
+              {route.label}
+            </Link>
           );
         })}
 
         {/* Contact */}
-        <button className={`hidden active:scale-95 md:flex w-[138px] h-12 justify-center items-center text-[14px] font-bold cursor-pointer ${borderColor} border rounded-md ${textColor} ${contactColor} ${contactTextColor} transition-all duration-300 ease-out`}>
+        <button
+          className={`hidden active:scale-95 md:flex w-[138px] h-12 justify-center items-center text-[14px] font-bold cursor-pointer ${borderColor} border rounded-md ${textColor} ${contactColor} ${contactTextColor} transition-all duration-300 ease-out`}
+        >
           CONTACT
         </button>
 
@@ -73,7 +80,12 @@ export default function Navbar() {
           className={`w-12 h-12 flex active:scale-95 justify-center items-center ${borderColor} border rounded-md cursor-pointer md:hidden transition-all duration-300`}
           onClick={() => setIsOpen(!isOpen)}
         >
-          <Menu size={16} color={hamburgerColor} strokeWidth={1} absoluteStrokeWidth />
+          <Menu
+            size={16}
+            color={hamburgerColor}
+            strokeWidth={1}
+            absoluteStrokeWidth
+          />
         </div>
       </div>
       <div
@@ -90,16 +102,18 @@ export default function Navbar() {
                 key={index}
                 className={`cursor-pointer active:scale-95 ${textColor} text-[14px] font-normal transition-colors duration-300 hover:underline`}
               >
-                {route}
+                {route.label}
               </div>
             );
           })}
           {/* Contact */}
-          <button className={`flex active:scale-95 w-full h-9 justify-center ${textColor} items-center text-[14px] font-bold cursor-pointer ${borderColor} border rounded-md ${contactColor} ${contactTextColor} transition-all duration-300 ease-out bg-transparent sm:text-light`}>
+          <button
+            className={`flex active:scale-95 w-full h-9 justify-center ${textColor} items-center text-[14px] font-bold cursor-pointer ${borderColor} border rounded-md ${contactColor} ${contactTextColor} transition-all duration-300 ease-out bg-transparent sm:text-light`}
+          >
             CONTACT
           </button>
         </div>
       </div>
-    </nav >
+    </nav>
   );
 }
