@@ -1,3 +1,4 @@
+import { Facebook, Instagram, Linkedin } from "lucide-react";
 export const NAVBAR_TITLE = "Lorem";
 
 export interface NavbarLables {
@@ -105,6 +106,25 @@ export const SERVICE_CONTENT = {
       description:
         "Full service range including technical skills, design, business understanding.",
       icon: "CheckSquare",
+    },
+  ],
+};
+
+export const FOOTER = {
+  title: "Personal",
+  services: ["Design", "Development", "DB Design", "API"],
+  socialMedia: [
+    {
+      icon: Linkedin,
+      href: "",
+    },
+    {
+      icon: Facebook,
+      href: "",
+    },
+    {
+      icon: Instagram,
+      href: "",
     },
   ],
 };
