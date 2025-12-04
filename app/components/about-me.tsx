@@ -26,7 +26,7 @@ export default function AboutMe() {
         </div>
         <div className="w-[400px]">
           <h5 className="text-dark-accent">{ABOUT_ME.name}</h5>
-          <h2 className="text-[40px] md:text-[56px] font-extrabold text-dark leading-[64px]">
+          <h2 className="text-[40px] md:text-[56px] font-extrabold text-dark leading-16">
             {ABOUT_ME.title}
           </h2>
           <p className="text-[20px] text-dark mt-[26px]">{ABOUT_ME.subtitle}</p>
