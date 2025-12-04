@@ -28,7 +28,7 @@ function ProjectCard({ project }: { project: ProjectCardProps }) {
       <div
         className="
       absolute inset-0 p-3 text-light group-hover:overflow-y-auto group-active:overflow-y-auto
-      pointer-events-none
+      pointer-events-none transparent-scrollbar
     "
       >
         <div
@@ -36,7 +36,7 @@ function ProjectCard({ project }: { project: ProjectCardProps }) {
         opacity-0 translate-y-10
         group-hover:opacity-100 group-hover:translate-y-0 group-active:opacity-100 group-active:translate-y-0
         transition-all duration-500 ease-out
-        pointer-events-auto
+        pointer-events-auto .transparent-scrollbar
       "
         >
           {/* Title */}

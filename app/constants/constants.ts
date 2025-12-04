@@ -26,13 +26,13 @@ export const HERO_CONTENT = {
 };
 
 export const ABOUT_ME = {
-  name: "Gabriel Pires",
+  name: "GABRIEL PIRES",
   title: "Professional Web Designer",
   subtitle: "Provides a full service range",
   description: `Ability to put themselves in the merchant's shoes. It is meant to
             partner on the long run, and work as an extension of the merchant's
-            team.`
-}
+            team.`,
+};
 
 export const TECHNOLOGIES_FILES = [
   "angular.png",
