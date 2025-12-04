@@ -1,3 +1,4 @@
+'use client';
 import Image from "next/image";
 import { FEATURES_CONTENT } from "@/constants/constants";
 import Section from "@/UI/section";
@@ -6,9 +7,9 @@ import { Check } from "lucide-react";
 export default function Features() {
     return (
         <>
-            <Section className="bg-bg-dark py-20" theme="dark">
+            <Section className="bg-bg-dark py-10" theme="dark">
                 <div className="container mx-auto">
-                    <div className="flex flex-col-reverse gap-10 md:flex-row items-center justify-between">
+                    <div className="flex flex-col-reverse md:flex-row items-center justify-between">
                         {/* Left Column: Text and Main Features */}
                         <div>
                             <h5 className="text-dark-accent font-bold uppercase mb-4 tracking-widest">
