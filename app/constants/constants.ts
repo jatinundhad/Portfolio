@@ -118,3 +118,29 @@ export const SERVICE_CONTENT = {
     },
   ],
 };
+
+export const FEATURES_CONTENT = {
+  subtitle: "Our Features",
+  title: ["Give Your Project", "A New Life"],
+  description:
+    "We provide a full service range including technical skills, design, business understanding.",
+  mainFeatures: [
+    "Responsive Design",
+    "Clean Code",
+    "Fast Performance",
+    "SEO Optimized",
+  ],
+  illustration: "/assets/features-illustration.svg",
+  bottomSection: {
+    title: "I Help Companies Move Faster",
+    buttonText: "Get Started",
+    description:
+      "We provide a full service range including technical skills, design, business understanding.",
+    images: {
+      star: "/assets/star.svg",
+      gift: "/assets/gitft-box.svg",
+      cloud: "/assets/cloud.svg",
+      block: "/assets/get-started-right-block.svg",
+    },
+  },
+};

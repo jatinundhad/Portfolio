@@ -1,3 +1,4 @@
+'use client';
 import { SERVICE_CONTENT, SERVICE_ID } from "@/constants/constants";
 import { Plus, Monitor, Server, Database, CheckSquare } from "lucide-react";
 import Section from "@/UI/section";

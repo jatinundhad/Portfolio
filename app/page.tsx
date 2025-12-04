@@ -3,6 +3,7 @@ import KnownTechnologies from "@/components/known-technologies";
 import AboutMe from "@/components/about-me";
 import Projects from "@/components/projects";
 import Service from "@/components/service";
+import Features from "@/components/features";
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <Service />
       <Projects />
       <AboutMe/>
+      <Features />
     </main>
   );
 }
