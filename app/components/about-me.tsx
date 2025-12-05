@@ -30,37 +30,40 @@ export default function AboutMe() {
             {ABOUT_ME.title}
           </h2>
           <p className="text-[20px] text-dark mt-[26px]">{ABOUT_ME.subtitle}</p>
-          <div className="text-[16px] text-dark-gray font-light mt-[18px]">
+          <div className="text-[16px] text-dark/64 mt-[18px]">
             {ABOUT_ME.description}
+          </div>
+          <div className="bg-light shadow-2xl mt-[34px] rounded-md w-[138px] h-12 flex justify-center items-center cursor-pointer font-bold active:scale-95 text-[14px] text-dark-gray">
+            <div>ABOUT ME</div>
           </div>
         </div>
       </div>
-      <div>
+      <div className="mt-[96px] md:mt-[240px]">
         <div className="w-full grid place-items-center grid-cols-1 md:grid-cols-2">
           <div className="w-full hover:bg-light transition-colors h-44 border-2 border-b-0 md:border-b-2 md:border-r-0 border-[#F3D1BF] rounded-t-sm md:rounded-l-sm md:rounded-t-none flex justify-center items-center m-0">
-            <div className="rounded-full w-16 h-16 md:w-20 md:h-20 bg-[#EF6C57] flex justify-center items-center">
+            <div className="rounded-full w-25 h-25 md:w-20 md:h-20 bg-[#EF6C57] flex justify-center items-center">
               <CalendarCheck
                 size={48}
-                className="w-7 h-7 md:w-12 md:h-12"
+                className="w-12 h-12 md:w-12 md:h-12"
                 color="#ffffff"
               />
             </div>
-            <div className="pl-12">
-              <h3 className="text-dark">3</h3>
-              <div className="font-[20px]">Years of experience</div>
+            <div className="pl-5">
+              <h3 className="text-dark font-extrabold">3</h3>
+              <div className="font-[20px] -mt-2.5">Years of experience</div>
             </div>
           </div>
           <div className="w-full hover:bg-light transition-colors h-44 border-2 border-[#F3D1BF] rounded-b-sm md:rounded-r-sm md:rounded-bl-none flex justify-center items-center m-0">
-            <div className="rounded-full w-16 h-16 md:w-20 md:h-20 bg-[#EF6C57] flex justify-center items-center">
+            <div className="rounded-full w-25 h-25 md:w-20 md:h-20 bg-[#EF6C57] flex justify-center items-center">
               <BriefcaseBusiness
                 size={48}
-                className="w-7 h-7 md:w-12 md:h-12"
+                className="w-12 h-12 md:w-12 md:h-12"
                 color="#ffffff"
               />
             </div>
-            <div className="pl-12">
-              <h3 className="text-dark">3</h3>
-              <div className="font-[20px]">Projects Completed</div>
+            <div className="pl-5">
+              <h3 className="text-dark font-extrabold">3</h3>
+              <div className="font-[20px] mt-[-10px]">Projects Completed</div>
             </div>
           </div>
         </div>
