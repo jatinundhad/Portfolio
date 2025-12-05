@@ -1,3 +1,4 @@
+'use client';
 import { SERVICE_CONTENT, SERVICE_ID } from "@/constants/constants";
 import { Plus, Monitor, Server, Database, CheckSquare } from "lucide-react";
 import Section from "@/UI/section";
@@ -42,7 +43,7 @@ export default function Service() {
             return (
               <div
                 key={index}
-                className={`w-full h-full md:p-[30px] p-[20px] ${borderClass} hover:bg-light  transition-colors`}
+                className={`w-full h-full md:p-[30px] p-5 ${borderClass} hover:bg-light  transition-colors`}
               >
                 <div>
                   <div className="flex items-center gap-4 mb-8">

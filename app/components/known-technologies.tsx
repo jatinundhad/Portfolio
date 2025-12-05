@@ -6,10 +6,10 @@ export default function KnownTechnologies() {
   return (
     <section
       data-theme="light"
-      className="px-[23px] py-10 overflow-hidden w-full md:px-[135px] border-b-[1px] border-dark-accent/60"
+      className="px-[23px] py-10 overflow-hidden w-full md:px-[135px] border-b border-dark-accent/60"
     >
-      <h5 className="text-center font-semibold text-dark-accent">
-        Technologies I Work With
+      <h5 className="text-center font-bold text-dark-accent tracking-wide">
+        TECHNOLOGIES I WORK WITH
       </h5>
       <div className="w-full overflow-x-hidden whitespace-nowrap py-6">
         <div className="flex gap-10 animate-marquee-continuous">

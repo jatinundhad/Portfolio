@@ -1,3 +1,4 @@
+'use client';
 import { HERO_CONTENT } from "@/constants/constants";
 import Image from "next/image";
 import Section from "@/UI/section";

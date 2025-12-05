@@ -61,7 +61,7 @@ export default function Navbar() {
             <Link
               key={index}
               href={route.link}
-              className={`hidden hover:underline active:scale-95 md:inline cursor-pointer ${textColor} text-[14px] font-normal transition-colors duration-300`}
+              className={`hidden hover:underline md:inline cursor-pointer ${textColor} text-[14px] font-normal transition-colors duration-300`}
             >
               {route.label}
             </Link>
@@ -98,12 +98,13 @@ export default function Navbar() {
         <div className="flex flex-col justify-center items-start gap-1.5">
           {NAVBAR_ROUTES.map((route, index) => {
             return (
-              <div
+              <Link
                 key={index}
+                href={route.link}
                 className={`cursor-pointer active:scale-95 ${textColor} text-[14px] font-normal transition-colors duration-300 hover:underline`}
               >
                 {route.label}
-              </div>
+              </Link>
             );
           })}
           {/* Contact */}

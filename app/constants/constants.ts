@@ -8,9 +8,10 @@ export interface NavbarLables {
 
 export const PROJECT_ID = "project";
 export const SERVICE_ID = "service";
+export const ABOUT_ME_ID = "about-me";
 
 export const NAVBAR_ROUTES: NavbarLables[] = [
-  { label: "About", link: "" },
+  { label: "About", link: `/#${ABOUT_ME_ID}` },
   { label: "Services", link: `/#${SERVICE_ID}` },
   { label: "Projects", link: `/#${PROJECT_ID}` },
   { label: "FAQ", link: "" },
@@ -23,6 +24,15 @@ export const HERO_CONTENT = {
     "Agency provides a full service range including technical skills, design, business understanding.",
   buttonText: "See My Work",
   imageAlt: "Gabriel Pires",
+};
+
+export const ABOUT_ME = {
+  name: "GABRIEL PIRES",
+  title: "Professional Web Designer",
+  subtitle: "Provides a full service range",
+  description: `Ability to put themselves in the merchant's shoes. It is meant to
+            partner on the long run, and work as an extension of the merchant's
+            team.`,
 };
 
 export const TECHNOLOGIES_FILES = [
@@ -127,4 +137,29 @@ export const FOOTER = {
       href: "",
     },
   ],
+}
+export const FEATURES_CONTENT = {
+  subtitle: "Our Features",
+  title: ["Give Your Project", "A New Life"],
+  description:
+    "We provide a full service range including technical skills, design, business understanding.",
+  mainFeatures: [
+    "Responsive Design",
+    "Clean Code",
+    "Fast Performance",
+    "SEO Optimized",
+  ],
+  illustration: "/assets/features-illustration.svg",
+  bottomSection: {
+    title: "I Help Companies Move Faster",
+    buttonText: "Get Started",
+    description:
+      "We provide a full service range including technical skills, design, business understanding.",
+    images: {
+      star: "/assets/star.svg",
+      gift: "/assets/gitft-box.svg",
+      cloud: "/assets/cloud.svg",
+      block: "/assets/get-started-right-block.svg",
+    },
+  },
 };

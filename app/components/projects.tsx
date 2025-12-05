@@ -7,40 +7,55 @@ import {
 import Section from "@/UI/section";
 import { Github, Link } from "lucide-react";
 import Image from "next/image";
+import { useState } from "react";
 
 function ProjectCard({ project }: { project: ProjectCardProps }) {
+  const [clicked, setClicked] = useState<boolean>(false);
   return (
-    <div className="m-2 rounded-sm group relative w-[300px] h-[300px] md:w-[295px] md:h-[330px] overflow-hidden">
+    <div className="m-2 cursor-pointer active:scale-98 rounded-sm group relative w-[300px] h-[350px] md:w-[295px] md:h-[400px] overflow-hidden">
       {/* IMAGE */}
       <Image
         src={project.image}
         alt={project.image}
         fill
-        className="transition-all rounded-sm duration-500 opacity-90 group-active:opacity-10 group-hover:opacity-10"
+        className={`transition-all rounded-sm duration-500 group-hover:opacity-10 ${
+          clicked ? "opacity-10" : "opacity-90"
+        }`}
       />
 
       {/* TITLE BEFORE HOVER */}
-      <h3 className="group-active:hidden group-hover:hidden absolute bottom-3 text-center left-3 text-light font-semibold drop-shadow-lg z-10">
+      <h3
+        className={`group-hover:hidden ${
+          clicked && "hidden"
+        } absolute bottom-3 text-center left-3 text-light font-semibold drop-shadow-lg z-10`}
+      >
         {project.title}
       </h3>
 
       {/* HOVER CONTENT WRAPPER (ANIMATED) */}
       <div
-        className="
-      absolute inset-0 p-3 text-light group-hover:overflow-y-auto group-active:overflow-y-auto
-      pointer-events-none
-    "
+        className={`
+      absolute inset-0 p-3 text-light group-hover:overflow-y-auto
+      pointer-events-none transparent-scrollbar ${clicked && "overflow-y-auto"}
+    `}
       >
         <div
-          className="
-        opacity-0 translate-y-10
-        group-hover:opacity-100 group-hover:translate-y-0 group-active:opacity-100 group-active:translate-y-0
+          className={`
+        opacity-0
+        group-hover:opacity-100 group-hover:translate-y-0
         transition-all duration-500 ease-out
-        pointer-events-auto
-      "
+        pointer-events-auto .transparent-scrollbar ${
+          clicked ? "opacity-100 translate-y-0" : "translate-y-10"
+        }
+      `}
         >
           {/* Title */}
-          <h3 className="font-semibold mb-2">{project.title}</h3>
+          <h3
+            className="font-semibold mb-2"
+            onClick={() => setClicked(!clicked)}
+          >
+            {project.title}
+          </h3>
 
           {/* Links */}
           <div className="w-full flex gap-3 mb-3">
@@ -57,7 +72,12 @@ function ProjectCard({ project }: { project: ProjectCardProps }) {
           </div>
 
           {/* DESCRIPTION (scrollable) */}
-          <p className="text-white text-sm">{project.description}</p>
+          <p
+            className="text-white text-sm"
+            onClick={() => setClicked(!clicked)}
+          >
+            {project.description}
+          </p>
         </div>
       </div>
     </div>
