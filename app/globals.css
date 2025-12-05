@@ -85,4 +85,28 @@
   .animate-marquee-continuous {
     animation: marquee-continuous 30s linear infinite; /* Adjust duration as needed */
   }
+  /* Universal class for minimal transparent scrollbars */
+  .transparent-scrollbar {
+    scrollbar-width: thin; /* Firefox */
+    scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+  }
+
+  /* Chrome, Edge, Safari */
+  .transparent-scrollbar::-webkit-scrollbar {
+    width: 4px; /* VERY thin */
+  }
+
+  .transparent-scrollbar::-webkit-scrollbar-track {
+    background: transparent; /* Transparent track */
+  }
+
+  .transparent-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.25); /* Light transparent thumb */
+    border-radius: 10px; /* Rounded edges */
+  }
+
+  /* On hover, slightly more visible */
+  .transparent-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: var(--color-bg-light);
+  }
 }

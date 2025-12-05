@@ -7,9 +7,10 @@ export interface NavbarLables {
 
 export const PROJECT_ID = "project";
 export const SERVICE_ID = "service";
+export const ABOUT_ME_ID = "about-me";
 
 export const NAVBAR_ROUTES: NavbarLables[] = [
-  { label: "About", link: "" },
+  { label: "About", link: `/#${ABOUT_ME_ID}` },
   { label: "Services", link: `/#${SERVICE_ID}` },
   { label: "Projects", link: `/#${PROJECT_ID}` },
   { label: "FAQ", link: "" },
@@ -22,6 +23,15 @@ export const HERO_CONTENT = {
     "Agency provides a full service range including technical skills, design, business understanding.",
   buttonText: "See My Work",
   imageAlt: "Gabriel Pires",
+};
+
+export const ABOUT_ME = {
+  name: "GABRIEL PIRES",
+  title: "Professional Web Designer",
+  subtitle: "Provides a full service range",
+  description: `Ability to put themselves in the merchant's shoes. It is meant to
+            partner on the long run, and work as an extension of the merchant's
+            team.`,
 };
 
 export const TECHNOLOGIES_FILES = [
