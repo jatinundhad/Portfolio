@@ -1,3 +1,4 @@
+"use client";
 import { BriefcaseBusiness, CalendarCheck } from "lucide-react";
 import { ABOUT_ME_ID, ABOUT_ME } from "@/constants/constants";
 import Section from "@/UI/section";
@@ -38,7 +39,7 @@ export default function AboutMe() {
           </div>
         </div>
       </div>
-      <div className="mt-[96px] md:mt-[240px]">
+      <div className="mt-24 md:mt-60">
         <div className="w-full grid place-items-center grid-cols-1 md:grid-cols-2">
           <div className="w-full hover:bg-light transition-colors h-44 border-2 border-b-0 md:border-b-2 md:border-r-0 border-[#F3D1BF] rounded-t-sm md:rounded-l-sm md:rounded-t-none flex justify-center items-center m-0">
             <div className="rounded-full w-25 h-25 md:w-20 md:h-20 bg-[#EF6C57] flex justify-center items-center">
@@ -63,7 +64,7 @@ export default function AboutMe() {
             </div>
             <div className="pl-5">
               <h3 className="text-dark font-extrabold">3</h3>
-              <div className="font-[20px] mt-[-10px]">Projects Completed</div>
+              <div className="font-[20px] -mt-2.5">Projects Completed</div>
             </div>
           </div>
         </div>
