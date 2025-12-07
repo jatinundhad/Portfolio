@@ -1,3 +1,4 @@
+"use client";
 import { BriefcaseBusiness, CalendarCheck } from "lucide-react";
 import { ABOUT_ME_ID, ABOUT_ME } from "@/constants/constants";
 import Section from "@/UI/section";
@@ -62,7 +63,7 @@ export default function AboutMe() {
             </div>
             <div className="pl-5">
               <h3 className="text-dark font-extrabold">3</h3>
-              <div className="font-[20px] mt-[-10px]">Projects Completed</div>
+              <div className="font-[20px] -mt-2.5">Projects Completed</div>
             </div>
           </div>
         </div>

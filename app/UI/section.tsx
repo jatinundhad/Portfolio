@@ -6,6 +6,7 @@ interface SectionProps {
   id?: string;
   theme?: "light" | "dark";
   overridePaddings?: boolean;
+  overrideHeight?: boolean;
 }
 
 export default function Section({
@@ -14,13 +15,14 @@ export default function Section({
   id,
   theme = "light",
   overridePaddings = false,
+  overrideHeight = false,
 }: SectionProps) {
   return (
     <section
       id={id}
       data-theme={theme}
-      className={`${
-        overridePaddings ? "" : "md:min-h-[750px] px-[23px] md:px-[135px] py-15"
+      className={`${overridePaddings ? "" : "px-[23px] md:px-[135px] py-15"} ${
+        overrideHeight ? "" : "md:min-h-[750px]"
       } ${className}`}
     >
       {children}

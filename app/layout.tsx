@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Epilogue, Poppins } from "next/font/google";
 import Navbar from "@/components/navbar";
+import Footer from "@/components/footer";
 import "./globals.css";
 
 const poppins = Poppins({
@@ -32,6 +33,7 @@ export default function RootLayout({
       <body className={`${poppins.variable} ${epilogue.variable} antialiased`}>
         <Navbar />
         {children}
+        <Footer />
       </body>
     </html>
   );
