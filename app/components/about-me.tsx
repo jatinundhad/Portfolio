@@ -16,9 +16,8 @@ export default function AboutMe() {
       <div className="flex flex-col md:flex-row items-center flex-wrap">
         <div className="w-full md:w-1/2 p-5 flex justify-center">
           <Image
-            src="/about-me-pic.png"
+            src="/about-me-pic.svg"
             className="w-[300px] h-[300px] md:w-[500px] md:h-[500px]"
-            quality={100}
             alt="About Me"
             width={500}
             height={500}
@@ -38,7 +37,7 @@ export default function AboutMe() {
           </div>
         </div>
       </div>
-      <div className="mt-[96px] md:mt-[130px]">
+      <div className="mt-[50px]">
         <div className="w-full grid place-items-center grid-cols-1 md:grid-cols-2">
           <div className="w-full hover:bg-light transition-colors h-44 border-2 border-b-0 md:border-b-2 md:border-r-0 border-[#F3D1BF] rounded-t-sm md:rounded-l-sm md:rounded-t-none flex justify-center items-center m-0">
             <div className="rounded-full w-25 h-25 md:w-20 md:h-20 bg-[#EF6C57] flex justify-center items-center">
