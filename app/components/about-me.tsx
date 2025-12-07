@@ -3,6 +3,7 @@ import { BriefcaseBusiness, CalendarCheck } from "lucide-react";
 import { ABOUT_ME_ID, ABOUT_ME } from "@/constants/constants";
 import Section from "@/UI/section";
 import Image from "next/image";
+import Link from "next/link";
 
 export default function AboutMe() {
   return (
@@ -33,9 +34,9 @@ export default function AboutMe() {
           <div className="text-[16px] text-dark/64 mt-[18px]">
             {ABOUT_ME.description}
           </div>
-          <div className="bg-light shadow-2xl mt-[34px] rounded-md w-[138px] h-12 flex justify-center items-center cursor-pointer font-bold active:scale-95 text-[14px] text-dark-gray">
-            <div>ABOUT ME</div>
-          </div>
+          <Link href="/#about-me" className="bg-light uppercase shadow-2xl mt-[34px] rounded-md w-[138px] h-12 flex justify-center items-center cursor-pointer font-bold active:scale-95 text-[14px] text-dark-gray">
+            About Me
+          </Link>
         </div>
       </div>
       <div className="mt-[50px]">

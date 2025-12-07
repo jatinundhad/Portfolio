@@ -38,9 +38,9 @@ export default function Navbar() {
   const borderColor = theme === "dark" ? "border-white/30" : "border-dark/30";
   const pentagonColor = "#EF6D58";
   const hamburgerColor = theme === "dark" ? "#ffffff" : "#391400";
-  const contactColor = theme === "dark" ? "hover:bg-light" : "hover:bg-dark";
+  const contactColor = theme === "dark" ? "hover:bg-light active:bg-light" : "hover:bg-dark active:bg-dark";
   const contactTextColor =
-    theme === "dark" ? "hover:text-dark" : "hover:text-light";
+    theme === "dark" ? "hover:text-dark active:text-dark" : "hover:text-light active:text-light";
 
   return (
     <nav className="fixed top-0 w-full min-h-20 backdrop-blur-lg content-center z-50 transition-colors duration-300">
@@ -59,9 +59,8 @@ export default function Navbar() {
           {/* Sections */}
           {NAVBAR_ROUTES.map((route, index) => {
             return (
-              <li>
+              <li key={index}>
                 <Link
-                  key={index}
                   href={route.link}
                   className={`hidden active:scale-95 hover:underline md:inline cursor-pointer ${textColor} text-[14px] font-normal transition-colors duration-300`}
                 >

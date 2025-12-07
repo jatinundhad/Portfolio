@@ -152,7 +152,7 @@ const Contact = () => {
                         <p className="text-light/64 text-[16px] max-w-md mb-8 leading-relaxed">
                             Have a project in mind or just want to say hi? Feel free to send me a message.
                         </p>
-                        <div className="flex flex-col gap-4 mb-10">
+                        <div className="flex flex-col gap-4">
                             <div className="flex items-center gap-3">
                                 <div className="bg-dark-accent rounded-full p-2">
                                     <LocateIcon className="w-6 h-6 text-white" />
