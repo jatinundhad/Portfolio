@@ -12,7 +12,7 @@ import { useState } from "react";
 function ProjectCard({ project }: { project: ProjectCardProps }) {
   const [clicked, setClicked] = useState<boolean>(false);
   return (
-    <div className="m-2 rounded-sm group relative w-[300px] h-[350px] md:w-[295px] md:h-[400px] overflow-hidden">
+    <div className="m-2 rounded-sm group relative w-[350px] h-[400px] md:w-[400px] md:h-[500px] overflow-hidden">
       {/* IMAGE */}
       <Image
         src={project.image}
@@ -81,8 +81,8 @@ export default function Projects() {
       className="w-full py-6 bg-bg-dark"
     >
       <div className="px-[23px] md:px-[135px]">
-        <h5 className="text-dark-accent font-bold uppercase">PORTFOLIO</h5>
-        <h2 className="text-light font-extrabold">Projects</h2>
+        <h5 className="text-dark-accent font-bold uppercase my-3 text-center">PORTFOLIO</h5>
+        <h2 className="text-light font-extrabold text-center">Projects</h2>
       </div>
       <div className="p-2 w-full flex justify-around flex-wrap overflow-y-hidden">
         {ALL_PROJECTS.map((project, index) => {
