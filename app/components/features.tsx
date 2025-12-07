@@ -7,7 +7,7 @@ import { Check } from "lucide-react";
 export default function Features() {
     return (
         <>
-            <Section className="bg-bg-dark py-10" theme="dark">
+            <Section className="bg-bg-dark py-10 flex items-center" theme="dark">
                 <div className="container mx-auto">
                     <div className="flex flex-col-reverse md:flex-row items-center justify-between">
                         {/* Left Column: Text and Main Features */}

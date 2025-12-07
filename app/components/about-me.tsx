@@ -13,8 +13,8 @@ export default function AboutMe() {
       <h2 className="text-dark text-center font-extrabold text-[40px] md:text-[56px] leading-tight">
         About Me
       </h2>
-      <div className="w-full flex items-center flex-wrap mb-[50px] justify-around">
-        <div>
+      <div className="flex flex-col md:flex-row items-center flex-wrap">
+        <div className="w-full md:w-1/2 p-5 flex justify-center">
           <Image
             src="/about-me-pic.png"
             className="w-[300px] h-[300px] md:w-[500px] md:h-[500px]"
@@ -24,8 +24,8 @@ export default function AboutMe() {
             height={500}
           />
         </div>
-        <div className="w-[400px]">
-          <h5 className="text-dark-accent">{ABOUT_ME.name}</h5>
+        <div className="w-full md:w-1/2 p-5">
+          <h5 className="text-dark-accent font-bold uppercase mb-4">{ABOUT_ME.name}</h5>
           <h2 className="text-[40px] md:text-[56px] font-extrabold text-dark leading-16">
             {ABOUT_ME.title}
           </h2>
@@ -38,7 +38,7 @@ export default function AboutMe() {
           </div>
         </div>
       </div>
-      <div className="mt-[96px] md:mt-[240px]">
+      <div className="mt-[96px] md:mt-[130px]">
         <div className="w-full grid place-items-center grid-cols-1 md:grid-cols-2">
           <div className="w-full hover:bg-light transition-colors h-44 border-2 border-b-0 md:border-b-2 md:border-r-0 border-[#F3D1BF] rounded-t-sm md:rounded-l-sm md:rounded-t-none flex justify-center items-center m-0">
             <div className="rounded-full w-25 h-25 md:w-20 md:h-20 bg-[#EF6C57] flex justify-center items-center">

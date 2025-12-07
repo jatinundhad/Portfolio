@@ -18,16 +18,14 @@ function ProjectCard({ project }: { project: ProjectCardProps }) {
         src={project.image}
         alt={project.image}
         fill
-        className={`transition-all rounded-sm duration-500 group-hover:opacity-10 ${
-          clicked ? "opacity-10" : "opacity-90"
-        }`}
+        className={`transition-all rounded-sm duration-500 group-hover:opacity-10 ${clicked ? "opacity-10" : "opacity-90"
+          }`}
       />
 
       {/* TITLE BEFORE HOVER */}
       <h3
-        className={`group-hover:hidden ${
-          clicked && "hidden"
-        } absolute bottom-3 text-center left-3 text-light font-semibold drop-shadow-lg z-10`}
+        className={`group-hover:hidden ${clicked && "hidden"
+          } absolute bottom-3 text-center left-3 text-light font-semibold drop-shadow-lg z-10`}
       >
         {project.title}
       </h3>
@@ -45,9 +43,8 @@ function ProjectCard({ project }: { project: ProjectCardProps }) {
         opacity-0
         group-hover:opacity-100 group-hover:translate-y-0
         transition-all duration-500 ease-out
-        pointer-events-auto .transparent-scrollbar ${
-          clicked ? "opacity-100 translate-y-0" : "translate-y-10"
-        }
+        pointer-events-auto .transparent-scrollbar ${clicked ? "opacity-100 translate-y-0" : "translate-y-10"
+            }
       `}
         >
           {/* Title */}
@@ -84,7 +81,7 @@ export default function Projects() {
       className="w-full py-6 bg-bg-dark"
     >
       <div className="px-[23px] md:px-[135px]">
-        <h5 className="text-light-accent">PORTFOLIO</h5>
+        <h5 className="text-dark-accent font-bold uppercase">PORTFOLIO</h5>
         <h2 className="text-light font-extrabold">Projects</h2>
       </div>
       <div className="p-2 w-full flex justify-around flex-wrap overflow-y-hidden">

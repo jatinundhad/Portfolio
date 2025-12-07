@@ -144,3 +144,9 @@ export const FEATURES_CONTENT = {
     },
   },
 };
+
+export const CONTACT_INFO = {
+    location: "203, Anand Nagar, Ahmedabad, Gujarat, India",
+    phone: "+91 6355021806",
+    email: "jatinundhad0712+contact@gmail.com",
+}
