@@ -14,7 +14,6 @@ export const NAVBAR_ROUTES: NavbarLables[] = [
   { label: "About", link: `/#${ABOUT_ME_ID}` },
   { label: "Services", link: `/#${SERVICE_ID}` },
   { label: "Projects", link: `/#${PROJECT_ID}` },
-  { label: "FAQ", link: "" },
 ];
 
 export const HERO_CONTENT = {

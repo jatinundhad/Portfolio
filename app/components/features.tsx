@@ -3,6 +3,7 @@ import Image from "next/image";
 import { FEATURES_CONTENT } from "@/constants/constants";
 import Section from "@/UI/section";
 import { Check } from "lucide-react";
+import Link from "next/link";
 
 export default function Features() {
     return (
@@ -81,9 +82,9 @@ export default function Features() {
                             <h3 className="text-dark font-extrabold text-[32px] leading-tight mb-6">
                                 {FEATURES_CONTENT.bottomSection.title}
                             </h3>
-                            <button className="bg-dark-accent text-white px-8 py-3 rounded-md font-bold uppercase shadow-lg hover:bg-[#d65a46] transition-colors">
+                            <Link href="/#contact" className="bg-dark-accent text-white w-[154px] h-12 rounded-md font-bold uppercase shadow-lg hover:bg-[#d65a46] active:scale-95 cursor-pointer flex justify-center items-center">
                                 {FEATURES_CONTENT.bottomSection.buttonText}
-                            </button>
+                            </Link>
                         </div>
 
                         {/* Col 2: Description */}

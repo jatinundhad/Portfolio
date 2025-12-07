@@ -55,25 +55,30 @@ export default function Navbar() {
           <h4 className="inline">{NAVBAR_TITLE}</h4>
         </div>
 
-        {/* Sections */}
-        {NAVBAR_ROUTES.map((route, index) => {
-          return (
-            <Link
-              key={index}
-              href={route.link}
-              className={`hidden hover:underline md:inline cursor-pointer ${textColor} text-[14px] font-normal transition-colors duration-300`}
-            >
-              {route.label}
-            </Link>
-          );
-        })}
+        <ul className="hidden md:flex gap-20 mx-5">
+          {/* Sections */}
+          {NAVBAR_ROUTES.map((route, index) => {
+            return (
+              <li>
+                <Link
+                  key={index}
+                  href={route.link}
+                  className={`hidden active:scale-95 hover:underline md:inline cursor-pointer ${textColor} text-[14px] font-normal transition-colors duration-300`}
+                >
+                  {route.label}
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
 
         {/* Contact */}
-        <button
+        <Link
           className={`hidden active:scale-95 md:flex w-[138px] h-12 justify-center items-center text-[14px] font-bold cursor-pointer ${borderColor} border rounded-md ${textColor} ${contactColor} ${contactTextColor} transition-all duration-300 ease-out`}
+          href="/#contact"
         >
           CONTACT
-        </button>
+        </Link>
 
         {/* Hamburger Icon */}
         <div
@@ -108,11 +113,12 @@ export default function Navbar() {
             );
           })}
           {/* Contact */}
-          <button
+          <Link
             className={`flex active:scale-95 w-full h-9 justify-center ${textColor} items-center text-[14px] font-bold cursor-pointer ${borderColor} border rounded-md ${contactColor} ${contactTextColor} transition-all duration-300 ease-out bg-transparent sm:text-light`}
+            href="/#contact"
           >
             CONTACT
-          </button>
+          </Link>
         </div>
       </div>
     </nav>

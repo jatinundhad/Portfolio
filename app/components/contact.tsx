@@ -2,7 +2,7 @@
 import React from 'react';
 import emailjs from '@emailjs/browser';
 import Section from "@/UI/section";
-import { Phone, Mail, LocateIcon } from "lucide-react";
+import { Phone, Mail, LocateIcon, Copy, Check } from "lucide-react";
 import { CONTACT_INFO } from "@/constants/constants";
 
 const Contact = () => {
@@ -13,6 +13,20 @@ const Contact = () => {
         message: ''
     });
     const [status, setStatus] = React.useState<'idle' | 'sending' | 'success' | 'error'>('idle');
+    const [emailCopied, setEmailCopied] = React.useState(false);
+    const [phoneCopied, setPhoneCopied] = React.useState(false);
+
+    const handleCopyEmail = () => {
+        navigator.clipboard.writeText(CONTACT_INFO.email);
+        setEmailCopied(true);
+        setTimeout(() => setEmailCopied(false), 2000);
+    };
+
+    const handleCopyPhone = () => {
+        navigator.clipboard.writeText(CONTACT_INFO.phone);
+        setPhoneCopied(true);
+        setTimeout(() => setPhoneCopied(false), 2000);
+    };
 
     const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
         setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -143,7 +157,7 @@ const Contact = () => {
                                 <div className="bg-dark-accent rounded-full p-2">
                                     <LocateIcon className="w-6 h-6 text-white" />
                                 </div>
-                                <span className="text-light text-[20px]">
+                                <span className="text-light text-[18px] md:text-[20px]">
                                     {CONTACT_INFO.location}
                                 </span>
                             </div>
@@ -151,17 +165,39 @@ const Contact = () => {
                                 <div className="bg-dark-accent rounded-full p-2">
                                     <Phone className="w-6 h-6 text-white" />
                                 </div>
-                                <span className="text-light text-[20px]">
+                                <span className="text-light text-[18px] md:text-[20px]">
                                     {CONTACT_INFO.phone}
                                 </span>
+                                <button
+                                    onClick={handleCopyPhone}
+                                    className="text-light/50 hover:text-white transition-colors p-1 rounded-md cursor-pointer"
+                                    title="Copy Phone"
+                                >
+                                    {phoneCopied ? (
+                                        <Check className="w-5 h-5 text-green-500" />
+                                    ) : (
+                                        <Copy className="w-5 h-5" />
+                                    )}
+                                </button>
                             </div>
-                            <div className="flex items-center gap-3">
+                            <div className="flex items-center gap-3 overflow-auto">
                                 <div className="bg-dark-accent rounded-full p-2">
                                     <Mail className="w-6 h-6 text-white" />
                                 </div>
-                                <span className="text-light text-[20px]">
+                                <span className="text-light text-[18px] md:text-[20px] overflow-auto">
                                     {CONTACT_INFO.email}
                                 </span>
+                                <button
+                                    onClick={handleCopyEmail}
+                                    className="text-light/50 hover:text-white transition-colors p-1 rounded-md cursor-pointer"
+                                    title="Copy Email"
+                                >
+                                    {emailCopied ? (
+                                        <Check className="w-5 h-5 text-green-500" />
+                                    ) : (
+                                        <Copy className="w-5 h-5" />
+                                    )}
+                                </button>
                             </div>
                         </div>
                     </div>

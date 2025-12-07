@@ -2,6 +2,7 @@
 import { HERO_CONTENT } from "@/constants/constants";
 import Image from "next/image";
 import Section from "@/UI/section";
+import Link from "next/link";
 
 export default function Hero() {
   return (
@@ -22,9 +23,9 @@ export default function Hero() {
           <p className="text-light/64 text-[16px] max-w-md mb-8 leading-relaxed">
             {HERO_CONTENT.description}
           </p>
-          <button className="bg-dark-accent text-white w-[154px] h-12 rounded-md font-bold uppercase shadow-lg hover:bg-[#d65a46] active:scale-95 cursor-pointer">
+          <Link href="/#project" className="bg-dark-accent text-white w-[154px] h-12 rounded-md font-bold uppercase shadow-lg hover:bg-[#d65a46] active:scale-95 cursor-pointer flex justify-center items-center">
             {HERO_CONTENT.buttonText}
-          </button>
+          </Link>
         </div>
 
         {/* Right Content - Image */}
