@@ -32,8 +32,7 @@ const Contact = () => {
                 setStatus('success');
                 setFormData({ name: '', email: '', title: '', message: '' });
                 setTimeout(() => setStatus('idle'), 5000);
-            }, (error) => {
-                console.error('EmailJS Error:', error);
+            }, () => {
                 setStatus('error');
                 setTimeout(() => setStatus('idle'), 5000);
             });
