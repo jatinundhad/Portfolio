@@ -4,16 +4,18 @@ import AboutMe from "@/components/about-me";
 import Projects from "@/components/projects";
 import Service from "@/components/service";
 import Features from "@/components/features";
+import Contact from "@/components/contact";
 
 export default function Home() {
   return (
     <main>
       <Hero />
-      <KnownTechnologies/>
+      <KnownTechnologies />
       <Service />
       <Projects />
-      <AboutMe/>
+      <AboutMe />
       <Features />
+      <Contact />
     </main>
   );
 }

@@ -14,7 +14,6 @@ export const NAVBAR_ROUTES: NavbarLables[] = [
   { label: "About", link: `/#${ABOUT_ME_ID}` },
   { label: "Services", link: `/#${SERVICE_ID}` },
   { label: "Projects", link: `/#${PROJECT_ID}` },
-  { label: "FAQ", link: "" },
 ];
 
 export const HERO_CONTENT = {
@@ -163,3 +162,9 @@ export const FEATURES_CONTENT = {
     },
   },
 };
+
+export const CONTACT_INFO = {
+    location: "203, Anand Nagar, Ahmedabad, Gujarat, India",
+    phone: "+91 63550 21806",
+    email: "jatinundhad0712+contact@gmail.com",
+}
