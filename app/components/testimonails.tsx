@@ -1,3 +1,4 @@
+"use client";
 import Section from "@/UI/section";
 import {
   TESTIMONIALS,
@@ -10,11 +11,11 @@ export default function Testimonails() {
   return (
     <Section theme="light" id={TESTIMONAIALS_ID}>
       <h5 className="text-dark-accent text-center">TESTIMONAILS</h5>
-      <p className="text-center block mt-5 mb-16">
+      <div className="text-center block mt-5 mb-16">
         <div className="text-dark font-extrabold md:text-[56px] text-[40px]">
           What My Clients Saying
         </div>
-      </p>
+      </div>
       <div className="grid grid-cols-1 md:grid-cols-3 rounded-md md:divide-x-2 divide-y-2 md:divide-y-0 border-2 border-[#F3D1BF] divide-solid divide-[#F3D1BF] overflow-visible">
         {TESTIMONIALS.map((testimonial, index) => {
           const Icon = testimonial.imageAvatar;
