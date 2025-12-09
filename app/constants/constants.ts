@@ -10,6 +10,7 @@ export const PROJECT_ID = "project";
 export const SERVICE_ID = "service";
 export const ABOUT_ME_ID = "about-me";
 export const TESTIMONAIALS_ID = "testimonails";
+export const CONTACT_ID = "contact";
 
 export const NAVBAR_ROUTES: NavbarLables[] = [
   { label: "About", link: `/#${ABOUT_ME_ID}` },
@@ -188,3 +189,8 @@ export const TESTIMONIALS = [
 ];
 
 export const MAX_CHAR_TESTIMONIAL = 200;
+export const CONTACT_INFO = {
+    location: "203, Anand Nagar, Ahmedabad, Gujarat, India",
+    phone: "+91 63550 21806",
+    email: "jatinundhad0712+contact@gmail.com",
+}
