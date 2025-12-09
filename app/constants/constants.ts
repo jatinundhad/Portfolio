@@ -1,4 +1,4 @@
-import { Facebook, Instagram, Linkedin } from "lucide-react";
+import { Facebook, Instagram, Linkedin, UserRound } from "lucide-react";
 export const NAVBAR_TITLE = "Lorem";
 
 export interface NavbarLables {
@@ -9,11 +9,14 @@ export interface NavbarLables {
 export const PROJECT_ID = "project";
 export const SERVICE_ID = "service";
 export const ABOUT_ME_ID = "about-me";
+export const TESTIMONAIALS_ID = "testimonails";
+export const CONTACT_ID = "contact";
 
 export const NAVBAR_ROUTES: NavbarLables[] = [
   { label: "About", link: `/#${ABOUT_ME_ID}` },
   { label: "Services", link: `/#${SERVICE_ID}` },
   { label: "Projects", link: `/#${PROJECT_ID}` },
+  { label: "Testimonails", link: `/#${TESTIMONAIALS_ID}` },
 ];
 
 export const HERO_CONTENT = {
@@ -136,7 +139,7 @@ export const FOOTER = {
       href: "",
     },
   ],
-}
+};
 export const FEATURES_CONTENT = {
   subtitle: "Our Features",
   title: ["Give Your Project", "A New Life"],
@@ -163,6 +166,29 @@ export const FEATURES_CONTENT = {
   },
 };
 
+export const TESTIMONIALS = [
+  {
+    name: "Name",
+    imageAvatar: UserRound,
+    description:
+      "description description description descriptiondescription description description descriptiondescription description description descriptiondescription description description descriptiondescription description description descriptiondescription description description descriptiondescription description description descriptiondescription description description descriptiondescription description description descriptiondescription description description description",
+    nameSubtitle: "Subtitle",
+  },
+  {
+    name: "Name",
+    imageAvatar: UserRound,
+    description: "description description description description",
+    nameSubtitle: "Subtitle",
+  },
+  {
+    name: "Name",
+    imageAvatar: UserRound,
+    description: "description description description description",
+    nameSubtitle: "Subtitle",
+  },
+];
+
+export const MAX_CHAR_TESTIMONIAL = 200;
 export const CONTACT_INFO = {
     location: "203, Anand Nagar, Ahmedabad, Gujarat, India",
     phone: "+91 63550 21806",

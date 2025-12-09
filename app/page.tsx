@@ -4,6 +4,7 @@ import AboutMe from "@/components/about-me";
 import Projects from "@/components/projects";
 import Service from "@/components/service";
 import Features from "@/components/features";
+import Testimonails from "@/components/testimonails";
 import Contact from "@/components/contact";
 
 export default function Home() {
@@ -16,6 +17,7 @@ export default function Home() {
       <AboutMe />
       <Features />
       <Contact />
+      <Testimonails />
     </main>
   );
 }

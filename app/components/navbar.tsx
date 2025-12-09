@@ -1,7 +1,7 @@
 "use client";
 import { useState, useEffect } from "react";
 import { Menu, Pentagon } from "lucide-react";
-import { NAVBAR_ROUTES, NAVBAR_TITLE } from "@/constants/constants";
+import { CONTACT_ID, NAVBAR_ROUTES, NAVBAR_TITLE } from "@/constants/constants";
 import Link from "next/link";
 
 export default function Navbar() {
@@ -74,7 +74,7 @@ export default function Navbar() {
         {/* Contact */}
         <Link
           className={`hidden active:scale-95 md:flex w-[138px] h-12 justify-center items-center text-[14px] font-bold cursor-pointer ${borderColor} border rounded-md ${textColor} ${contactColor} ${contactTextColor} transition-all duration-300 ease-out`}
-          href="/#contact"
+          href={`/#${CONTACT_ID}`}
         >
           CONTACT
         </Link>

@@ -3,7 +3,7 @@ import React from 'react';
 import emailjs from '@emailjs/browser';
 import Section from "@/UI/section";
 import { Phone, Mail, LocateIcon, Copy, Check } from "lucide-react";
-import { CONTACT_INFO } from "@/constants/constants";
+import { CONTACT_INFO, CONTACT_ID } from "@/constants/constants";
 
 const Contact = () => {
     const [formData, setFormData] = React.useState({
@@ -53,7 +53,7 @@ const Contact = () => {
     };
 
     return (
-        <Section className="py-[130px] bg-bg-dark" id="contact" theme="dark">
+        <Section className="py-[130px] bg-bg-dark" id={CONTACT_ID} theme="dark">
             <div className="container mx-auto">
                 <div className="flex flex-col lg:flex-row justify-between items-center gap-[50px] lg:gap-[100px]">
                     {/* Left Side: Form */}
@@ -117,7 +117,7 @@ const Contact = () => {
                                 ></textarea>
                             </div>
 
-                            <div className="flex justify-end mt-[20px]">
+                            <div className="flex justify-end mt-5">
                                 <button
                                     type="submit"
                                     disabled={status === 'sending'}
