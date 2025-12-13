@@ -189,7 +189,7 @@ export const TESTIMONIALS = [
   },
 ];
 
-export const MAX_CHAR_TESTIMONIAL = 200;
+export const MAX_CHAR_TESTIMONIAL = 150;
 export const CONTACT_INFO = {
   location: "203, Anand Nagar, Ahmedabad, Gujarat, India",
   phone: "+91 63550 21806",

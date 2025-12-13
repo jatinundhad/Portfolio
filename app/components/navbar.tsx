@@ -36,7 +36,6 @@ export default function Navbar() {
 
   const textColor = theme === "dark" ? "text-light" : "text-dark";
   const borderColor = theme === "dark" ? "border-white/30" : "border-dark/30";
-  const pentagonColor = "#EF6D58";
   const hamburgerColor = theme === "dark" ? "#ffffff" : "#391400";
   const contactColor =
     theme === "dark"
@@ -63,10 +62,10 @@ export default function Navbar() {
           {/* Sections */}
           {NAVBAR_ROUTES.map((route, index) => {
             return (
-              <li key={index}>
+              <li key={index} className="active:scale-95">
                 <Link
                   href={route.link}
-                  className={`hidden active:scale-95 hover:underline md:inline cursor-pointer ${textColor} text-[14px] font-normal transition-colors duration-300`}
+                  className={`hidden hover:underline md:inline cursor-pointer ${textColor} text-[14px] font-normal transition-colors duration-300`}
                 >
                   {route.label}
                 </Link>
@@ -110,7 +109,7 @@ export default function Navbar() {
               <Link
                 key={index}
                 href={route.link}
-                className={`cursor-pointer active:scale-95 ${textColor} text-[14px] font-normal transition-colors duration-300 hover:underline`}
+                className={`cursor-pointer active:scale-95 ${textColor} text-[14px] font-normal transition-colors duration-300 hover:underline active:underline`}
               >
                 {route.label}
               </Link>

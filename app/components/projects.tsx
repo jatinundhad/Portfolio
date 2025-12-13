@@ -27,7 +27,7 @@ function ProjectCard({ project }: { project: ProjectCardProps }) {
       <h3
         className={`group-hover:hidden ${
           clicked && "hidden"
-        } absolute bottom-3 text-center left-3 text-light font-semibold drop-shadow-lg z-10`}
+        } absolute bottom-3 text-left left-3 text-light font-semibold drop-shadow-lg z-10`}
       >
         {project.title}
       </h3>
