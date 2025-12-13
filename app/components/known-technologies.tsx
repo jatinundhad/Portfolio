@@ -17,7 +17,7 @@ export default function KnownTechnologies() {
           {TECHNOLOGIES_FILES.map((file, index) => (
             <Image
               key={index}
-              src={`/known-technologies/${file}`}
+              src={`/assets/known-technologies/${file}`}
               alt={file}
               width={60}
               height={60}
@@ -30,7 +30,7 @@ export default function KnownTechnologies() {
           {TECHNOLOGIES_FILES.map((file, index) => (
             <Image
               key={`dup-${index}`}
-              src={`/known-technologies/${file}`}
+              src={`/assets/known-technologies/${file}`}
               alt={file}
               width={80}
               height={80}

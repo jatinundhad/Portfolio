@@ -39,7 +39,7 @@ export default function Hero() {
 
           <div className="relative z-10">
             <Image
-              src="/assets/hero-illustration.svg"
+              src="/assets/hero/hero-illustration.svg"
               alt={HERO_CONTENT.imageAlt}
               width={600}
               height={700}

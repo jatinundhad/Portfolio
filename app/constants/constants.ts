@@ -62,7 +62,7 @@ export const ALL_PROJECTS: ProjectCardProps[] = [
     title: "Portfolio",
     description:
       "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
-    image: "/projects/docs.jpg",
+    image: "/assets/projects/docs.jpg",
     github: "github",
     demo: "demo",
   },
@@ -70,7 +70,7 @@ export const ALL_PROJECTS: ProjectCardProps[] = [
     title: "Google Docs Clone",
     description:
       "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
-    image: "/projects/docs.jpg",
+    image: "/assets/projects/docs.jpg",
     github: "github",
     demo: "demo",
   },
@@ -78,7 +78,7 @@ export const ALL_PROJECTS: ProjectCardProps[] = [
     title: "title",
     description:
       "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
-    image: "/projects/docs.jpg",
+    image: "/assets/projects/docs.jpg",
     github: "github",
     demo: "demo",
   },
@@ -86,7 +86,7 @@ export const ALL_PROJECTS: ProjectCardProps[] = [
     title: "title",
     description:
       "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
-    image: "/projects/docs.jpg",
+    image: "/assets/projects/docs.jpg",
     github: "github",
     demo: "demo",
   },
@@ -150,17 +150,17 @@ export const FEATURES_CONTENT = {
     "Fast Performance",
     "Testing",
   ],
-  illustration: "/assets/features-illustration.svg",
+  illustration: "/assets/features/features-illustration.svg",
   bottomSection: {
     title: "I Help Customers to solve their problems",
     buttonText: "Get Started",
     description:
       "Every customer has a unique problem, and I help them to solve their problems. I try to understand their needs and provide the best possible solution.",
     images: {
-      star: "/assets/star.svg",
-      gift: "/assets/gitft-box.svg",
-      cloud: "/assets/cloud.svg",
-      block: "/assets/get-started-right-block.svg",
+      star: "/assets/features/star.svg",
+      gift: "/assets/features/gift-box.svg",
+      cloud: "/assets/features/cloud.svg",
+      block: "/assets/features/get-started-right-block.svg",
     },
   },
 };
