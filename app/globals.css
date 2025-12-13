@@ -67,7 +67,7 @@
 /* Define a utility to use the keyframes within Tailwind's system */
 @layer utilities {
   .animate-marquee-slow {
-    animation: marquee 15s linear infinite;
+    animation: marquee 10s linear infinite;
   }
 }
 

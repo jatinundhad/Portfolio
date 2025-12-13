@@ -48,13 +48,14 @@ export default function Footer() {
           {FOOTER.socialMedia.map((item, index) => {
             const Icon = item.icon;
             return (
-              <Link
+              <a
                 href={item.href}
                 key={index}
+                target="_blank"
                 className="rounded-full active:scale-95 cursor-pointer bg-light-accent flex justify-center items-center w-12 h-12"
               >
                 <Icon size={16} color="#ffffff" />
-              </Link>
+              </a>
             );
           })}
         </div>

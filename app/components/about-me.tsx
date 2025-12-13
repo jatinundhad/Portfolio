@@ -50,7 +50,7 @@ export default function AboutMe() {
               />
             </div>
             <div className="pl-5">
-              <h3 className="text-dark font-extrabold">3</h3>
+              <h3 className="text-dark font-extrabold">{ABOUT_ME.experience}+</h3>
               <div className="font-[20px] -mt-2.5">Years of experience</div>
             </div>
           </div>
@@ -63,7 +63,7 @@ export default function AboutMe() {
               />
             </div>
             <div className="pl-5">
-              <h3 className="text-dark font-extrabold">3</h3>
+              <h3 className="text-dark font-extrabold">{ABOUT_ME.projects}+</h3>
               <div className="font-[20px] -mt-2.5">Projects Completed</div>
             </div>
           </div>

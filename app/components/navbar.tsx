@@ -1,6 +1,6 @@
 "use client";
 import { useState, useEffect } from "react";
-import { Menu, Pentagon } from "lucide-react";
+import { Mail, Menu } from "lucide-react";
 import { CONTACT_ID, NAVBAR_ROUTES, NAVBAR_TITLE } from "@/constants/constants";
 import Link from "next/link";
 
@@ -38,9 +38,14 @@ export default function Navbar() {
   const borderColor = theme === "dark" ? "border-white/30" : "border-dark/30";
   const pentagonColor = "#EF6D58";
   const hamburgerColor = theme === "dark" ? "#ffffff" : "#391400";
-  const contactColor = theme === "dark" ? "hover:bg-light active:bg-light" : "hover:bg-dark active:bg-dark";
+  const contactColor =
+    theme === "dark"
+      ? "hover:bg-light active:bg-light"
+      : "hover:bg-dark active:bg-dark";
   const contactTextColor =
-    theme === "dark" ? "hover:text-dark active:text-dark" : "hover:text-light active:text-light";
+    theme === "dark"
+      ? "hover:text-dark active:text-dark"
+      : "hover:text-light active:text-light";
 
   return (
     <nav className="fixed top-0 w-full min-h-20 backdrop-blur-lg content-center z-50 transition-colors duration-300">
@@ -49,10 +54,9 @@ export default function Navbar() {
       >
         {/* Logo */}
         <div
-          className={`${textColor} flex gap-1.5 items-center justify-center h-12 content-center transition-colors duration-300`}
+          className={`${textColor} flex gap-1.5 items-center justify-center h-12 content-center transition-colors duration-300 font-extrabold`}
         >
-          <Pentagon size={48} color={pentagonColor} strokeWidth={2} />
-          <h4 className="inline">{NAVBAR_TITLE}</h4>
+          <h4 className="inline text-[30px]">{NAVBAR_TITLE}</h4>
         </div>
 
         <ul className="hidden md:flex gap-20 mx-5">
@@ -73,9 +77,10 @@ export default function Navbar() {
 
         {/* Contact */}
         <Link
-          className={`hidden active:scale-95 md:flex w-[138px] h-12 justify-center items-center text-[14px] font-bold cursor-pointer ${borderColor} border rounded-md ${textColor} ${contactColor} ${contactTextColor} transition-all duration-300 ease-out`}
+          className={`hidden active:scale-95 md:flex w-[138px] h-12 justify-center items-center text-[14px] font-bold cursor-pointer ${borderColor} border rounded-md ${textColor} ${contactColor} ${contactTextColor} transition-all duration-300 ease-out gap-3`}
           href={`/#${CONTACT_ID}`}
         >
+          <Mail />
           CONTACT
         </Link>
 
@@ -113,9 +118,10 @@ export default function Navbar() {
           })}
           {/* Contact */}
           <Link
-            className={`flex active:scale-95 w-full h-9 justify-center ${textColor} items-center text-[14px] font-bold cursor-pointer ${borderColor} border rounded-md ${contactColor} ${contactTextColor} transition-all duration-300 ease-out bg-transparent sm:text-light`}
+            className={`flex active:scale-95 w-full h-9 justify-center ${textColor} items-center text-[14px] font-bold cursor-pointer ${borderColor} border rounded-md ${contactColor} ${contactTextColor} transition-all duration-300 ease-out bg-transparent sm:text-light gap-2`}
             href="/#contact"
           >
+            <Mail />
             CONTACT
           </Link>
         </div>

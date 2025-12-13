@@ -10,7 +10,7 @@ import { Star } from "lucide-react";
 export default function Testimonails() {
   return (
     <Section theme="light" id={TESTIMONAIALS_ID}>
-      <h5 className="text-dark-accent text-center">TESTIMONAILS</h5>
+      <h5 className="text-dark-accent text-center font-bold">TESTIMONAILS</h5>
       <div className="text-center block mt-5 mb-16">
         <div className="text-dark font-extrabold md:text-[56px] text-[40px]">
           What My Clients Saying
@@ -18,7 +18,7 @@ export default function Testimonails() {
       </div>
       <div className="grid grid-cols-1 md:grid-cols-3 rounded-md md:divide-x-2 divide-y-2 md:divide-y-0 border-2 border-[#F3D1BF] divide-solid divide-[#F3D1BF] overflow-visible">
         {TESTIMONIALS.map((testimonial, index) => {
-          const Icon = testimonial.imageAvatar;
+          // const Icon = testimonial.imageAvatar;
 
           return (
             <div
@@ -48,8 +48,12 @@ export default function Testimonails() {
               </div>
 
               <div className="flex flex-wrap gap-5 mt-5">
-                <div className="rounded-full w-15 h-15 flex items-center justify-center bg-gray-50">
-                  <Icon />
+                <div className="rounded-full w-16 h-16 overflow-hidden flex items-center justify-center bg-gray-50 border relative">
+                  <img
+                    src={testimonial.imageAvatar}
+                    alt={testimonial.name}
+                    className="object-cover w-full h-full"
+                  />
                 </div>
                 <div>
                   <h4 className="text-dark font-bold">{testimonial.name}</h4>
@@ -61,11 +65,6 @@ export default function Testimonails() {
             </div>
           );
         })}
-      </div>
-      <div className="w-full mt-16 flex justify-center items-center">
-        <p className="text-[14px] p-3.5 cursor-pointer font-extrabold text-[#391400] rounded-md bg-light hover:bg-gray-50 shadow-2xl active:scale-95">
-          SEE ALL
-        </p>
       </div>
     </Section>
   );
