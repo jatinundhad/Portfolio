@@ -1,8 +1,9 @@
-'use client';
+"use client";
 import { HERO_CONTENT } from "@/constants/constants";
 import Image from "next/image";
 import Section from "@/UI/section";
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 export default function Hero() {
   return (
@@ -23,8 +24,11 @@ export default function Hero() {
           <p className="text-light/64 text-[16px] max-w-md mb-8 leading-relaxed">
             {HERO_CONTENT.description}
           </p>
-          <Link href="/#project" className="bg-dark-accent text-white w-[154px] h-12 rounded-md font-bold uppercase shadow-lg hover:bg-[#d65a46] active:scale-95 cursor-pointer flex justify-center items-center">
-            {HERO_CONTENT.buttonText}
+          <Link
+            href="/#project"
+            className="bg-dark-accent text-white w-[170px] h-12 rounded-md font-bold uppercase shadow-lg hover:bg-[#d65a46] active:scale-95 cursor-pointer flex justify-center items-center gap-2"
+          >
+            {HERO_CONTENT.buttonText} <ArrowRight />
           </Link>
         </div>
 
@@ -35,7 +39,7 @@ export default function Hero() {
 
           <div className="relative z-10">
             <Image
-              src="/assets/hero-illustration.svg"
+              src="/assets/hero/hero-illustration.svg"
               alt={HERO_CONTENT.imageAlt}
               width={600}
               height={700}

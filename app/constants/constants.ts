@@ -1,5 +1,5 @@
-import { Facebook, Instagram, Linkedin, UserRound } from "lucide-react";
-export const NAVBAR_TITLE = "Lorem";
+import { Instagram, Linkedin } from "lucide-react";
+export const NAVBAR_TITLE = "JU";
 
 export interface NavbarLables {
   label: string;
@@ -13,39 +13,40 @@ export const TESTIMONAIALS_ID = "testimonails";
 export const CONTACT_ID = "contact";
 
 export const NAVBAR_ROUTES: NavbarLables[] = [
-  { label: "About", link: `/#${ABOUT_ME_ID}` },
-  { label: "Services", link: `/#${SERVICE_ID}` },
-  { label: "Projects", link: `/#${PROJECT_ID}` },
-  { label: "Testimonails", link: `/#${TESTIMONAIALS_ID}` },
+  { label: "About", link: `#${ABOUT_ME_ID}` },
+  { label: "Services", link: `#${SERVICE_ID}` },
+  { label: "Projects", link: `#${PROJECT_ID}` },
+  { label: "Testimonails", link: `#${TESTIMONAIALS_ID}` },
 ];
 
 export const HERO_CONTENT = {
-  name: "Gabriel Pires",
-  title: ["The Simple,", "Clean Design"],
+  name: "Jatin Undhad",
+  title: ["Software Developer &", "Freelancer"],
   description:
-    "Agency provides a full service range including technical skills, design, business understanding.",
+    "I provide a full service range including Web development, Database design and Backend APIs.",
   buttonText: "See My Work",
-  imageAlt: "Gabriel Pires",
+  imageAlt: "Jatin Undhad",
 };
 
 export const ABOUT_ME = {
-  name: "GABRIEL PIRES",
-  title: "Professional Web Designer",
-  subtitle: "Provides a full service range",
-  description: `Ability to put themselves in the merchant's shoes. It is meant to
-            partner on the long run, and work as an extension of the merchant's
-            team.`,
+  name: "Jatin Undhad",
+  title: "Professional Software Developer",
+  subtitle: "Full Stack Developer",
+  description: `I am a passionate software developer with a strong background in Web Development, Database Design, and Developing backend APIs.`,
+  experience: 5,
+  projects: 3,
 };
 
 export const TECHNOLOGIES_FILES = [
-  "angular.png",
-  "mongo-db.png",
-  "next-js.png",
-  "pytest.png",
-  "python.png",
-  "react-js.png",
-  "jest.png",
-  "redux.png",
+  "angular.svg",
+  "mongodb.svg",
+  "nextjs.svg",
+  "pytest.svg",
+  "python.svg",
+  "reactjs.svg",
+  "jest.svg",
+  "redux.svg",
+  "nodejs.svg",
 ];
 
 export interface ProjectCardProps {
@@ -58,10 +59,18 @@ export interface ProjectCardProps {
 
 export const ALL_PROJECTS: ProjectCardProps[] = [
   {
-    title: "title",
+    title: "Portfolio",
     description:
       "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
-    image: "/projects/docs.jpg",
+    image: "/assets/projects/docs.jpg",
+    github: "github",
+    demo: "demo",
+  },
+  {
+    title: "Google Docs Clone",
+    description:
+      "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
+    image: "/assets/projects/docs.jpg",
     github: "github",
     demo: "demo",
   },
@@ -69,7 +78,7 @@ export const ALL_PROJECTS: ProjectCardProps[] = [
     title: "title",
     description:
       "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
-    image: "/projects/docs.jpg",
+    image: "/assets/projects/docs.jpg",
     github: "github",
     demo: "demo",
   },
@@ -77,15 +86,7 @@ export const ALL_PROJECTS: ProjectCardProps[] = [
     title: "title",
     description:
       "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
-    image: "/projects/docs.jpg",
-    github: "github",
-    demo: "demo",
-  },
-  {
-    title: "title",
-    description:
-      "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
-    image: "/projects/docs.jpg",
+    image: "/assets/projects/docs.jpg",
     github: "github",
     demo: "demo",
   },
@@ -93,30 +94,30 @@ export const ALL_PROJECTS: ProjectCardProps[] = [
 
 export const SERVICE_CONTENT = {
   subtitle: "Service",
-  title: "How I Can Help You With",
+  title: "How Can I Help You With?",
   items: [
     {
       title: "Frontend Development",
       description:
-        "Full service range including technical skills, design, business understanding.",
+        "Specialized in creating high perfomance and scalable web app in React, Angular and NextJS.",
       icon: "Monitor",
     },
     {
       title: "Backend Development",
       description:
-        "Full service range including technical skills, design, business understanding.",
+        "Provides services related to developing scalable Backend APIs using various programming languages including Python, Rust and NodeJS.",
       icon: "Server",
     },
     {
       title: "Database Design",
       description:
-        "Agency provides a full service range including technical skills, design, business understanding.",
+        "Provides services related to designing and managing databases using various database management systems including MongoDB, MySQL, PostgreSQL and SQLite.",
       icon: "Database",
     },
     {
       title: "Testing",
       description:
-        "Full service range including technical skills, design, business understanding.",
+        "Provides services related to testing like unit testing, integration testing and end-to-end testing.",
       icon: "CheckSquare",
     },
   ],
@@ -128,69 +129,69 @@ export const FOOTER = {
   socialMedia: [
     {
       icon: Linkedin,
-      href: "",
-    },
-    {
-      icon: Facebook,
-      href: "",
+      href: "https://www.linkedin.com/in/jatinundhad",
     },
     {
       icon: Instagram,
-      href: "",
+      href: "https://www.instagram.com/jatinundhad_712/?hl=en",
     },
   ],
 };
 export const FEATURES_CONTENT = {
-  subtitle: "Our Features",
-  title: ["Give Your Project", "A New Life"],
+  subtitle: "My Expertise",
+  title: ["I Provide", "Full Service Range"],
   description:
-    "We provide a full service range including technical skills, design, business understanding.",
+    "I provide a full service range including technical skills, design, business understanding.",
   mainFeatures: [
+    "Secured App",
+    "Scalable App",
     "Responsive Design",
     "Clean Code",
     "Fast Performance",
-    "SEO Optimized",
+    "Testing",
   ],
-  illustration: "/assets/features-illustration.svg",
+  illustration: "/assets/features/features-illustration.svg",
   bottomSection: {
-    title: "I Help Companies Move Faster",
+    title: "I Help Customers to solve their problems",
     buttonText: "Get Started",
     description:
-      "We provide a full service range including technical skills, design, business understanding.",
+      "Every customer has a unique problem, and I help them to solve their problems. I try to understand their needs and provide the best possible solution.",
     images: {
-      star: "/assets/star.svg",
-      gift: "/assets/gitft-box.svg",
-      cloud: "/assets/cloud.svg",
-      block: "/assets/get-started-right-block.svg",
+      star: "/assets/features/star.svg",
+      gift: "/assets/features/gift-box.svg",
+      cloud: "/assets/features/cloud.svg",
+      block: "/assets/features/get-started-right-block.svg",
     },
   },
 };
 
 export const TESTIMONIALS = [
   {
-    name: "Name",
-    imageAvatar: UserRound,
+    name: "Sarah Jenkins",
+    imageAvatar: "/assets/testimonials/sarah-jenkins.png",
     description:
-      "description description description descriptiondescription description description descriptiondescription description description descriptiondescription description description descriptiondescription description description descriptiondescription description description descriptiondescription description description descriptiondescription description description descriptiondescription description description descriptiondescription description description description",
-    nameSubtitle: "Subtitle",
+      "Jatin is an exceptional developer who consistently delivers high-quality code. His ability to understand complex requirements and translate them into seamless user experiences is impressive. A true professional!",
+    nameSubtitle: "Project Manager at TechFlow",
   },
   {
-    name: "Name",
-    imageAvatar: UserRound,
-    description: "description description description description",
-    nameSubtitle: "Subtitle",
+    name: "Michael Chen",
+    imageAvatar: "/assets/testimonials/michael-chen.png",
+    description:
+      "Working with Jatin was a game-changer for our project. His expertise in both frontend and backend technologies helped us scale our application efficiently. Highly recommended for full-stack needs.",
+    nameSubtitle: "CTO at StartUp Inc",
   },
   {
-    name: "Name",
-    imageAvatar: UserRound,
-    description: "description description description description",
-    nameSubtitle: "Subtitle",
+    name: "Emily Rodriguez",
+    imageAvatar: "/assets/testimonials/emily-rodriguez.png",
+    description:
+      "I love working with Jatin! He has a great eye for detail and always ensures the implementation matches the design perfectly. His communication skills make collaboration smooth and effortless.",
+    nameSubtitle: "Product Designer",
   },
 ];
 
-export const MAX_CHAR_TESTIMONIAL = 200;
+export const MAX_CHAR_TESTIMONIAL = 150;
 export const CONTACT_INFO = {
-    location: "203, Anand Nagar, Ahmedabad, Gujarat, India",
-    phone: "+91 63550 21806",
-    email: "jatinundhad0712+contact@gmail.com",
-}
+  location: "203, Anand Nagar, Ahmedabad, Gujarat, India",
+  phone: "+91 63550 21806",
+  email: "jatinundhad0712+contact@gmail.com",
+};

@@ -1,7 +1,8 @@
 'use client';
 import { SERVICE_CONTENT, SERVICE_ID } from "@/constants/constants";
-import { Plus, Monitor, Server, Database, CheckSquare } from "lucide-react";
+import { Plus, Monitor, Server, Database, CheckSquare, Send } from "lucide-react";
 import Section from "@/UI/section";
+import Link from "next/link";
 
 const iconMap: Record<string, React.ElementType> = {
   Monitor: Monitor,
@@ -57,12 +58,12 @@ export default function Service() {
                   <p className="text-dark/64 text-[16px] max-w-md mb-8 text-left">
                     {item.description}
                   </p>
-                  <button className="flex items-center gap-2 text-dark text-sm mt-auto group cursor-pointer">
-                    <div className="bg-white rounded-full p-1 shadow-md group-hover:bg-dark-accent group-hover:text-white transition-colors text-dark-accent">
-                      <Plus className="w-7 h-7" />
+                  {/* <Link href="#contact" className="flex items-center gap-2 text-dark text-sm mt-auto group cursor-pointer">
+                    <div className="bg-white rounded-full p-1 shadow-md group-hover:bg-dark-accent group-hover:text-white transition-colors text-dark-accent flex items-center justify-center">
+                      <Send className="w-5 h-5" />
                     </div>
-                    Learn More
-                  </button>
+                    Contact Now
+                  </Link> */}
                 </div>
               </div>
             );
@@ -71,7 +72,7 @@ export default function Service() {
 
         {/* Footer */}
         <div className="text-center mt-10 text-dark-gray/60">
-          Want more service? <span className="text-dark">Explore Now</span>
+          Want more service? <Link href="#contact" className="text-dark">Contact Now</Link>
         </div>
       </div>
     </Section>

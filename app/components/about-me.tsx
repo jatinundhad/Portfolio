@@ -18,7 +18,7 @@ export default function AboutMe() {
       <div className="flex flex-col md:flex-row items-center flex-wrap">
         <div className="w-full md:w-1/2 p-5 flex justify-center">
           <Image
-            src="/about-me-pic.svg"
+            src="/assets/about-me/about-me-pic.svg"
             className="w-[300px] h-[300px] md:w-[500px] md:h-[500px]"
             alt="About Me"
             width={500}
@@ -26,7 +26,9 @@ export default function AboutMe() {
           />
         </div>
         <div className="w-full md:w-1/2 p-5">
-          <h5 className="text-dark-accent font-bold uppercase mb-4">{ABOUT_ME.name}</h5>
+          <h5 className="text-dark-accent font-bold uppercase mb-4">
+            {ABOUT_ME.name}
+          </h5>
           <h2 className="text-[40px] md:text-[56px] font-extrabold text-dark leading-16">
             {ABOUT_ME.title}
           </h2>
@@ -34,7 +36,10 @@ export default function AboutMe() {
           <div className="text-[16px] text-dark/64 mt-[18px]">
             {ABOUT_ME.description}
           </div>
-          <Link href="/#about-me" className="bg-light uppercase shadow-2xl mt-[34px] rounded-md w-[138px] h-12 flex justify-center items-center cursor-pointer font-bold active:scale-95 text-[14px] text-dark-gray">
+          <Link
+            href="/#about-me"
+            className="bg-light uppercase shadow-2xl mt-[34px] rounded-md w-[138px] h-12 flex justify-center items-center cursor-pointer font-bold active:scale-95 text-[14px] text-dark-gray"
+          >
             About Me
           </Link>
         </div>
@@ -50,7 +55,9 @@ export default function AboutMe() {
               />
             </div>
             <div className="pl-5">
-              <h3 className="text-dark font-extrabold">3</h3>
+              <h3 className="text-dark font-extrabold">
+                {ABOUT_ME.experience}+
+              </h3>
               <div className="font-[20px] -mt-2.5">Years of experience</div>
             </div>
           </div>
@@ -63,7 +70,7 @@ export default function AboutMe() {
               />
             </div>
             <div className="pl-5">
-              <h3 className="text-dark font-extrabold">3</h3>
+              <h3 className="text-dark font-extrabold">{ABOUT_ME.projects}+</h3>
               <div className="font-[20px] -mt-2.5">Projects Completed</div>
             </div>
           </div>
