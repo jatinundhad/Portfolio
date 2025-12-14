@@ -18,16 +18,14 @@ function ProjectCard({ project }: { project: ProjectCardProps }) {
         src={project.image}
         alt={project.image}
         fill
-        className={`transition-all rounded-sm duration-500 group-hover:opacity-10 ${
-          clicked ? "opacity-10" : "opacity-90"
-        }`}
+        className={`transition-all rounded-sm duration-500 group-hover:opacity-10 ${clicked ? "opacity-10" : "opacity-90"
+          }`}
       />
 
       {/* TITLE BEFORE HOVER */}
       <h3
-        className={`group-hover:hidden ${
-          clicked && "hidden"
-        } absolute bottom-3 text-left left-3 text-light font-semibold drop-shadow-lg z-10`}
+        className={`group-hover:hidden ${clicked && "hidden"
+          } absolute bottom-0 text-left text-dark-accent font-semibold drop-shadow-lg z-10 bg-white/90 px-4`}
       >
         {project.title}
       </h3>
@@ -44,9 +42,8 @@ function ProjectCard({ project }: { project: ProjectCardProps }) {
         opacity-0
         group-hover:opacity-100 group-hover:translate-y-0
         transition-all duration-500 ease-out
-        pointer-events-auto .transparent-scrollbar ${
-          clicked ? "opacity-100 translate-y-0" : "translate-y-10"
-        }
+        pointer-events-auto .transparent-scrollbar ${clicked ? "opacity-100 translate-y-0" : "translate-y-10"
+            }
       `}
         >
           {/* Title */}
