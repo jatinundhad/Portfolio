@@ -54,25 +54,23 @@ export interface ProjectCardProps {
   description: string;
   image: string;
   github: string;
-  demo: string;
+  demo?: string;
 }
 
 export const ALL_PROJECTS: ProjectCardProps[] = [
   {
     title: "Portfolio",
     description:
-      "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
-    image: "/assets/projects/docs.jpg",
-    github: "github",
-    demo: "demo",
+      "A comprehensive personal portfolio designed to showcase my professional journey and technical expertise. Built using Next.js and TypeScript, this application features a highly responsive and accessible UI crafted with Tailwind CSS. It includes a dynamic project gallery, a dedicated services section, and a fully functional contact form integrated with EmailJS for real-time communication. The project demonstrates my ability to build performant, scalable, and aesthetically pleasing web applications with a focus on clean code and modern design principles.",
+    image: "/assets/projects/portfolio.png",
+    github: "https://github.com/jatinundhad/Portfolio",
   },
   {
-    title: "Google Docs Clone",
+    title: "Docs Clone",
     description:
-      "description description description description description description description description description description description description description descriptionv description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description description",
-    image: "/assets/projects/docs.jpg",
-    github: "github",
-    demo: "demo",
+      "This Real-Time Collaborative Document Editor is a sophisticated full-stack web application that replicates the core functionality of Google Docs while integrating advanced Generative AI capabilities. Built with React, TypeScript, and Node.js, it features a robust Socket.io architecture that enables multiple users to edit documents simultaneously with live synchronization and real-time cursor tracking. The platform includes a secure authentication system, a feature-rich text editor, and an intelligent writing assistant powered by LangChain that offers smart content suggestions. This project demonstrates expertise in building scalable, interactive web solutions by combining complex real-time data handling with modern AI integration and a responsive, professional user interface.",
+    image: "/assets/projects/docs-clone.png",
+    github: "https://github.com/jatinundhad/Docs-Clone",
   },
   {
     title: "title",
